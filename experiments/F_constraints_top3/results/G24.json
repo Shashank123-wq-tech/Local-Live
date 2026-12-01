@@ -1,0 +1,54 @@
+{
+  "id": "G24",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.015873015873015872,
+    "candidate_recall": 0.5873015873015873,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.047619047619047616
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely lists qualifying coffee venues and bakeries with the requested details, adhering strictly to the constraints provided.",
+      "evaluation_cost": 0.0017000000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0026760000000000004
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that mention qualifying coffee venues and bakeries with appropriate ratings and distances are ranked at the top, with no irrelevant nodes preceding them. This perfect ordering ensures the highest contextual precision, reflecting an excellent match to the input requirements.",
+      "evaluation_cost": 0.0016048000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1 through 4 in the retrieval context, including venue names, addresses, distances, and ratings. Additionally, the note about snapshot-supported results and unknown rating provenance is fully supported by the 'source' and 'rating_provenance' fields present in all nodes. There are no unsupported sentences, indicating complete alignment with the retrieval context.",
+      "evaluation_cost": 0.0014968000000000004
+    }
+  },
+  "trace_sha256": "1b63479d1dfdc4dbf3e64ea6a62e0a11358d86a619144390604589c9f0d61d90",
+  "elapsed_seconds": 136.41467772600117,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359f3",
+    "coffee shop/6689db5b24b447e351735a02",
+    "bakery/6689db4a24b447e351734df5",
+    "bakery/6689db4a24b447e351734e60"
+  ],
+  "usage": {
+    "prompt_tokens": 3000,
+    "completion_tokens": 1530,
+    "reasoning_tokens": 1196
+  }
+}

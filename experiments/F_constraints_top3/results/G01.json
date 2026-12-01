@@ -1,0 +1,53 @@
+{
+  "id": "G01",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.041666666666666664,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.125
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three dog parks near the specified location with accurate details and correct ordering. There are no irrelevant statements, making the answer perfectly relevant and concise.",
+      "evaluation_cost": 0.0014064000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0022744
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts are relevant and correctly ranked, with the first node providing the nearest dog park 'Grange Park Dog Off Leash Area' at 0.68 km, followed by 'Allan Gardens Dog Park' and 'St. Andrew's Playground Dog Park' at increasing distances. There are no irrelevant nodes ranked above relevant ones, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.001386
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 in the expected output are well-supported by nodes 1 to 3 in the retrieval context, which provide matching names, addresses, and distances for the dog parks. However, the final sentence about the results being snapshot-supported and not current business verification is not found in any node in the retrieval context, lowering the overall recall score.",
+      "evaluation_cost": 0.0012956000000000003
+    }
+  },
+  "trace_sha256": "b5cc5cc293e745c60aad6ac9ebb9362a679c026be66b13d7feeba26aad049f38",
+  "elapsed_seconds": 48.03512909999972,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dog park/6689dbf624b447e35173aa5a",
+    "dog park/6689dbf624b447e35173aa71",
+    "dog park/6689dbf624b447e35173aa64"
+  ],
+  "usage": {
+    "prompt_tokens": 2383,
+    "completion_tokens": 1373,
+    "reasoning_tokens": 1130
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "G14",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.07142857142857142,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.07142857142857142
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely lists martial arts schools meeting the criteria, including names, addresses, distances, and ratings, adhering strictly to the constraints provided.",
+      "evaluation_cost": 0.0015416000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.6,
+      "reason": "The score is 0.60 because while the ratings for WingTsun Toronto and Gold Tiger Karate Dojo are correctly stated as 5.0, the actual output incorrectly claims only two qualifying schools were found despite three being listed in the retrieval context, and it asserts deduplication due to shared addresses without support from the context.",
+      "evaluation_cost": 0.0029900000000000005
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about martial arts schools with the required ratings and distances are ranked higher than any irrelevant nodes, which are absent here. Specifically, the first node details 'WingTsun Toronto' with a perfect rating and close distance, the second node describes 'Gold Tiger Karate Dojo' with matching criteria, and the third node covers 'Aikido Tendokai' similarly. Since there are no irrelevant nodes ranked above these relevant nodes, the ranking is perfect and the score reflects this excellence.",
+      "evaluation_cost": 0.0014448
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding nodes in the retrieval context: sentences 1-3 match nodes 1-3 with exact names, addresses, distances, and ratings, while the final sentence about snapshot-supported results is corroborated by the 'source' and 'rating_provenance' fields in all nodes. There are no unsupported sentences, indicating perfect alignment with the retrieval context.",
+      "evaluation_cost": 0.0012760000000000002
+    }
+  },
+  "trace_sha256": "6ba4479e3924eea781173628f22efb3bfe2b1064f7c84b61d0527e5a2a11caeb",
+  "elapsed_seconds": 160.5431284089991,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "martial arts school/6689db5124b447e351735303",
+    "martial arts school/6689db5124b447e351735359",
+    "martial arts school/6689db5124b447e351735363"
+  ],
+  "usage": {
+    "prompt_tokens": 2719,
+    "completion_tokens": 1728,
+    "reasoning_tokens": 1366
+  }
+}

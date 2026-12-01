@@ -1,0 +1,53 @@
+{
+  "id": "G13",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.06521739130434782,
+    "candidate_recall": 0.9782608695652174,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.06521739130434782
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three nearby dance schools with names, addresses, and straight-line distances, adhering strictly to the specified constraints. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.0012952
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.002006
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about dance schools are ranked higher than any irrelevant nodes, with the first node detailing 'Dance TEQ Centre' at 0.59 km, the second node 'The Fame Lee Dance Company' at 0.91 km, and the third node 'Argentine Tango Toronto by Bulent & Lina' at 1.01 km, perfectly matching the expected output and ensuring no irrelevant nodes precede them. This flawless ordering justifies the perfect score.",
+      "evaluation_cost": 0.00136
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including precise addresses and distances, and the note about snapshot-supported results matches the 'source': 'frozen_snapshot' attribute in all nodes. This complete alignment justifies the perfect score.",
+      "evaluation_cost": 0.0012064000000000003
+    }
+  },
+  "trace_sha256": "f9f1658b0ce7d6de2da2af9a50078fd3805f9a931cfe6824ee826d49093f74ac",
+  "elapsed_seconds": 142.12494412800152,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dance school/6689db5324b447e35173541b",
+    "dance school/6689db5324b447e351735426",
+    "dance school/6689db5324b447e3517354a2"
+  ],
+  "usage": {
+    "prompt_tokens": 2601,
+    "completion_tokens": 1300,
+    "reasoning_tokens": 1091
+  }
+}

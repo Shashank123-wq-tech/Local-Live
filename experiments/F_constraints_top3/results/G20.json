@@ -1,0 +1,53 @@
+{
+  "id": "G20",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.057692307692307696,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.057692307692307696
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely filters, ranks, and presents the massage therapists as requested, demonstrating complete relevancy.",
+      "evaluation_cost": 0.0020192000000000005
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "evaluation_cost": 0.0028280000000000007
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts are relevant and ranked at the top positions. Each node provides complete and accurate information matching the input requirements, such as names, addresses, stored ratings of 5.0, and appropriate distances. There are no irrelevant nodes ranked above relevant ones, resulting in perfect contextual precision.",
+      "evaluation_cost": 0.0014408000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including business names, addresses, ratings, and distances. Additionally, the note about snapshot-supported results and unknown rating provenance is fully supported by the 'source' and 'rating_provenance' fields in all nodes. There are no unsupported statements, making the recall complete and accurate.",
+      "evaluation_cost": 0.001314
+    }
+  },
+  "trace_sha256": "56ced2f221fd5bed6190f2f9d06d14d2a371a79941b0b95e7e829b97bf261a23",
+  "elapsed_seconds": 180.2571066239998,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "massage therapist/6689db6224b447e351735eb6",
+    "massage therapist/6689db6224b447e351735ecc",
+    "massage therapist/6689db6224b447e351735eb8"
+  ],
+  "usage": {
+    "prompt_tokens": 2840,
+    "completion_tokens": 1366,
+    "reasoning_tokens": 975
+  }
+}

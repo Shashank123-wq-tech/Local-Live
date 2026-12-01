@@ -1,0 +1,53 @@
+{
+  "id": "G09",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.075,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.075
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input request by listing up to three nearby gift shops with names, addresses, and straight-line distances, adhering strictly to the specified constraints. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.0012564000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0022404
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about gift shops are ranked higher than any irrelevant nodes, with the first node giving the closest gift shop 'Canadian Naturalist' at 0.301 km, the second node listing 'The 5Fifty5 Shop at SickKids' at 0.512 km, and the third node showing 'Canada Gifts' at 0.599 km. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013856
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding nodes in the retrieval context: sentences 1, 2, and 3 match nodes 1, 2, and 3 respectively with exact names, addresses, and distances, and the final sentence about snapshot-supported results is confirmed by the 'source': 'frozen_snapshot' attribute in all nodes. There are no unsupported sentences, indicating perfect alignment.",
+      "evaluation_cost": 0.0011804000000000003
+    }
+  },
+  "trace_sha256": "29a4552cb9f341bef6cd43756b7438a98a599cb8509ad162d8f286c1cb2d0fb3",
+  "elapsed_seconds": 131.66834903400013,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gift shop/6689db9f24b447e351738375",
+    "gift shop/6689db9f24b447e3517383cf",
+    "gift shop/6689db9f24b447e35173839d"
+  ],
+  "usage": {
+    "prompt_tokens": 2655,
+    "completion_tokens": 837,
+    "reasoning_tokens": 568
+  }
+}

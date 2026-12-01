@@ -1,0 +1,53 @@
+{
+  "id": "G21",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.25,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.25
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input request with accurate, relevant information about golf venues near the specified location. There are no irrelevant statements, ensuring the answer is concise and on-topic.",
+      "evaluation_cost": 0.0014464
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0020667999999999997
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts are relevant and correctly ranked in order of proximity, with the first node providing the nearest venue 'Fairway Finder' at 2.11 km, followed by 'Tam O'Shanter Golf Course' at 3.50 km, and then 'Donalda Club' at 7.29 km. There are no irrelevant nodes ranked above relevant ones, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013656000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including exact names, addresses, and distances. Additionally, the note about snapshot-supported results aligns perfectly with the 'frozen_snapshot' source indicated in all nodes, demonstrating complete and accurate attribution.",
+      "evaluation_cost": 0.001172
+    }
+  },
+  "trace_sha256": "a263447278849b0ddd64ecc8472994957fb246a6d9ef187676b642679b054b75",
+  "elapsed_seconds": 138.87186921299872,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "golf course/6689dc1a24b447e35173bb17",
+    "golf course/6689dc1a24b447e35173baef",
+    "golf club/6689dc4a24b447e35173cf2d"
+  ],
+  "usage": {
+    "prompt_tokens": 2177,
+    "completion_tokens": 925,
+    "reasoning_tokens": 620
+  }
+}

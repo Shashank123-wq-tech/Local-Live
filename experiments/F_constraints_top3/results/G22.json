@@ -1,0 +1,52 @@
+{
+  "id": "G22",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.6666666666666666,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.6666666666666666
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully meets the input requirements without any irrelevant information. It precisely lists qualifying coffee venues with all requested details and adheres strictly to the constraints, making it perfectly relevant.",
+      "evaluation_cost": 0.0014592000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0021252
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that mention qualifying coffee venues with explicit outdoor seating evidence, such as a patio, are ranked higher than any irrelevant nodes. For example, the first node details 'Coffee Lunar' with a patio and a rating of 4.5 at 1.36 km, and the second node details 'HotBlack Coffee' with a small back patio and a rating of 4.6 at 1.8 km, both perfectly matching the input criteria. There are no irrelevant nodes ranked above these relevant ones, resulting in a perfect contextual precision score.",
+      "evaluation_cost": 0.0012292000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 and 2 are well-supported by nodes 1 and 2 in the retrieval context, providing matching names, addresses, ratings, and descriptions. However, sentence 3 about Sicilian Sidewalk Cafe lacks any supporting node, which lowers the overall recall. Additionally, the note about stored-rating provenance is supported by node 1. Overall, most information aligns with the retrieval context, but the missing data for the third venue justifies the partial score.",
+      "evaluation_cost": 0.0010864000000000002
+    }
+  },
+  "trace_sha256": "e31cbd2abdea52e4b09bd9fab0afab75739f001ea16617ae35f4cf6f1fe329a6",
+  "elapsed_seconds": 130.59712511899852,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359d3",
+    "coffee shop/6689db5b24b447e35173596b"
+  ],
+  "usage": {
+    "prompt_tokens": 1829,
+    "completion_tokens": 1499,
+    "reasoning_tokens": 1024
+  }
+}

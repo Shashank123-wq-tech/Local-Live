@@ -1,0 +1,53 @@
+{
+  "id": "G04",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.42857142857142855,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.42857142857142855
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the query with accurate, relevant information and no irrelevant statements were included.",
+      "evaluation_cost": 0.00142
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0023760000000000005
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant gym information with the required ratings and distances are ranked higher than any irrelevant nodes, which are absent. Each of the top three nodes clearly matches the input criteria, with accurate names, addresses, ratings, and distances, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0014092000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each gym listing in the expected output exactly matches the corresponding node in the retrieval context (nodes 1, 2, and 3), including address and stored rating details. Additionally, the note about snapshot-supported results and unknown rating provenance is directly supported by all nodes indicating 'frozen_snapshot' and 'rating_provenance' as 'present_prior_imputation_history_unknown'. There are no unsupported elements, making the recall complete and accurate.",
+      "evaluation_cost": 0.0013108
+    }
+  },
+  "trace_sha256": "c6740dcd62651980655cd5a05d451323bfe01616b28c1cfb255a104d18849f5c",
+  "elapsed_seconds": 128.4527572729994,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gym/6689db6f24b447e3517367a1",
+    "gym/6689db6f24b447e3517367d4",
+    "gym/6689db6f24b447e351736795"
+  ],
+  "usage": {
+    "prompt_tokens": 2121,
+    "completion_tokens": 1232,
+    "reasoning_tokens": 890
+  }
+}

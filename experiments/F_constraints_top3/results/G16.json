@@ -1,0 +1,53 @@
+{
+  "id": "G16",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.2
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, reflecting perfect relevancy.",
+      "evaluation_cost": 0.0017736000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0028136000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about Indian restaurants meeting the criteria are ranked higher than any irrelevant nodes, with no irrelevant nodes preceding them. This perfect ordering ensures maximum contextual precision, reflecting an excellent retrieval ranking.",
+      "evaluation_cost": 0.0013764
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding nodes in the retrieval context: sentences 1, 2, and 3 match nodes 1, 2, and 3 respectively with exact restaurant names, addresses, distances, and ratings, while the final sentence about snapshot-supported results is corroborated by the 'source' and 'rating_provenance' fields present in all nodes. There are no unsupported sentences, indicating complete alignment with the retrieval context.",
+      "evaluation_cost": 0.0013700000000000001
+    }
+  },
+  "trace_sha256": "b8b61b4dd56eed73eec43d53d61763d0e7b35fb623d1ab0299447c9d3221b299",
+  "elapsed_seconds": 107.67282143199918,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "indian restaurant/6689db5924b447e35173593b",
+    "indian restaurant/6689db5924b447e351735848",
+    "indian restaurant/6689db5924b447e351735938"
+  ],
+  "usage": {
+    "prompt_tokens": 2306,
+    "completion_tokens": 1598,
+    "reasoning_tokens": 1103
+  }
+}

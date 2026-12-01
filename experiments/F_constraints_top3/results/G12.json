@@ -1,0 +1,53 @@
+{
+  "id": "G12",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.07142857142857142,
+    "candidate_recall": 0.14285714285714285,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.10714285714285714
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the query with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, indicating perfect relevancy.",
+      "evaluation_cost": 0.0012964
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0021996000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked higher despite being irrelevant, as the first node is an irrelevant furniture store with a high rating and proximity, and subsequent nodes also do not meet the criteria or are excluded, indicating irrelevant nodes are prioritized over relevant ones.",
+      "evaluation_cost": 0.0012244
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the furniture stores listed in sentence 1 or the disclaimer in sentence 2 are found in any of the nodes in retrieval context, indicating no overlap or support from the provided context.",
+      "evaluation_cost": 0.0009420000000000001
+    }
+  },
+  "trace_sha256": "4d27e6e64af02ac9f4a946370f7b44e619863ac9261987eeca77cad928596e51",
+  "elapsed_seconds": 137.39658766500088,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "antique furniture store/6689dc1924b447e35173bab7",
+    "antique furniture store/6689dc1924b447e35173babd",
+    "antique furniture store/6689dc1924b447e35173bac2"
+  ],
+  "usage": {
+    "prompt_tokens": 2080,
+    "completion_tokens": 1793,
+    "reasoning_tokens": 1499
+  }
+}

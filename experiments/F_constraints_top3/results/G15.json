@@ -1,0 +1,53 @@
+{
+  "id": "G15",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.2
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without including any irrelevant information. It precisely lists up to three bakeries within 2 km that meet the specified criteria, ensuring accuracy and relevance throughout.",
+      "evaluation_cost": 0.0011472000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0021776
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that confirm Saturday 09:00 opening hours are ranked at the top, with no irrelevant nodes preceding them. Each of the first three nodes explicitly states Saturday hours starting at or before 09:00, perfectly matching the input criteria, resulting in an ideal ranking.",
+      "evaluation_cost": 0.0013056
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each bakery listed in the expected output directly corresponds to detailed information found in nodes 1, 2, and 3 of the retrieval context, including names, addresses, distances, and Saturday opening times. Additionally, the note about snapshot-supported results aligns perfectly with the 'source': 'frozen_snapshot' attribute present in all nodes, confirming full support from the retrieval context.",
+      "evaluation_cost": 0.0013624000000000002
+    }
+  },
+  "trace_sha256": "0de94abcad9c003f943c23a2286cfb9682d751091d4e8e1263bc0c1317623acb",
+  "elapsed_seconds": 120.72842652399959,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "bakery/6689db4a24b447e351734dbc",
+    "bakery/6689db4a24b447e351734d7b",
+    "bakery/6689db4a24b447e351734e1d"
+  ],
+  "usage": {
+    "prompt_tokens": 2324,
+    "completion_tokens": 1634,
+    "reasoning_tokens": 1392
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "G05",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.13043478260869565,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13043478260869565
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input request with accurate, relevant information and no irrelevant statements were included.",
+      "evaluation_cost": 0.0013992000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "evaluation_cost": 0.0024072000000000004
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about car rental agencies near the specified location are ranked higher than any irrelevant nodes, with the first three nodes each supplying precise names, addresses, and distances that perfectly match the expected output. There are no irrelevant nodes ranked above these relevant nodes, resulting in a perfect contextual precision score.",
+      "evaluation_cost": 0.0013604
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including precise addresses and distances for Hertz, Enterprise, and Avis car rentals, as well as the indication that these are snapshot-supported results from the 'frozen_snapshot' source. This complete alignment justifies the perfect contextual recall score.",
+      "evaluation_cost": 0.0012236
+    }
+  },
+  "trace_sha256": "75c75659a957e1b0361f2c7fbaaf02f304796a10c2eba5a25c423898ad6dbb3f",
+  "elapsed_seconds": 159.96315434999997,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "car rental agency/6689db7524b447e351736bec",
+    "car rental agency/6689db7524b447e351736bbe",
+    "car rental agency/6689db7524b447e351736bfc"
+  ],
+  "usage": {
+    "prompt_tokens": 2351,
+    "completion_tokens": 1013,
+    "reasoning_tokens": 704
+  }
+}

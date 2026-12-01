@@ -1,0 +1,51 @@
+{
+  "id": "G08",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 1.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three tire shops near the specified location with accurate details and correct ordering. There are no irrelevant statements, making the answer perfectly relevant and concise.",
+      "evaluation_cost": 0.0010140000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "evaluation_cost": 0.0014952000000000001
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts provides the exact name, address, and straight-line distance matching the input requirements, and there are no irrelevant nodes ranked higher. This perfect alignment ensures all relevant information is prioritized, resulting in an excellent score.",
+      "evaluation_cost": 0.0008224
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because only sentence 2 of the expected output is directly supported by node 1 in the retrieval context, while sentences 1, 3, and 4 are not found or implied in any node, resulting in limited alignment with the retrieval data.",
+      "evaluation_cost": 0.0008976000000000001
+    }
+  },
+  "trace_sha256": "1f9363b84d7c31ede1d1cfecdc84ffc8db9d0c2a08f2101c3279dd1c0141b10b",
+  "elapsed_seconds": 153.36193611700037,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "tire shop/6689db8324b447e3517374f2"
+  ],
+  "usage": {
+    "prompt_tokens": 1471,
+    "completion_tokens": 967,
+    "reasoning_tokens": 743
+  }
+}

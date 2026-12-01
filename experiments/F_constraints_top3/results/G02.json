@@ -1,0 +1,53 @@
+{
+  "id": "G02",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.5,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.75
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, reflecting perfect relevancy.",
+      "evaluation_cost": 0.0014240000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0028388000000000007
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about shawarma restaurants with the required ratings and distances are ranked higher than any irrelevant nodes, ensuring perfect ordering. There are no irrelevant nodes ranked above relevant ones, which justifies the perfect score.",
+      "evaluation_cost": 0.0013796000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including business names, addresses, distances, and ratings. Additionally, the note about snapshot-supported results and unknown rating provenance is fully supported by the 'source' and 'rating_provenance' fields in all nodes. There are no unsupported statements, making the recall complete and accurate.",
+      "evaluation_cost": 0.0012832000000000002
+    }
+  },
+  "trace_sha256": "a6e719d7254fb97e587a2533681f84791e6d715ac5af1502e2a34e3f99a8952d",
+  "elapsed_seconds": 40.6241744630006,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "shawarma restaurant/6689dbc624b447e3517394b4",
+    "shawarma restaurant/6689dbc624b447e351739513",
+    "shawarma restaurant/6689dbc624b447e3517394fd"
+  ],
+  "usage": {
+    "prompt_tokens": 2063,
+    "completion_tokens": 1280,
+    "reasoning_tokens": 966
+  }
+}

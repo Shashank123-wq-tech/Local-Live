@@ -1,0 +1,51 @@
+{
+  "id": "G23",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 1.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely lists up to three pharmacies within 2 km that confirm Monday at 11:00 hours, includes names, addresses, and distances, and adheres to all specified constraints. There are no irrelevant statements to lower the score.",
+      "evaluation_cost": 0.0011736000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0015420000000000002
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts provides all necessary details including the exact pharmacy name, address, confirmed Monday 11:00 opening hours, and precise straight-line distance, perfectly matching the input requirements. There are no irrelevant nodes ranked higher, ensuring optimal ranking and relevance.",
+      "evaluation_cost": 0.000912
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.3333333333333333,
+      "reason": "The score is 0.33 because only the first sentence in the expected output is supported by node 1 in the retrieval context, which contains matching details about Shoppers Drug Mart's address, distance, and opening hours. However, the subsequent sentences about the number of supported results and the nature of the snapshot-supported results are not found in the retrieval context, leading to a low overall recall.",
+      "evaluation_cost": 0.0008572
+    }
+  },
+  "trace_sha256": "18905291052fddf428e3aca569956acbd2f1df2e34bf340766b95d4d22a807cf",
+  "elapsed_seconds": 114.25160479000078,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "pharmacy/6689db7824b447e351736df2"
+  ],
+  "usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 1399,
+    "reasoning_tokens": 1141
+  }
+}

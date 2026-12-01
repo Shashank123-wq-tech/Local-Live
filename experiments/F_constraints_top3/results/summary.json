@@ -1,0 +1,111 @@
+{
+  "queries": 25,
+  "k": 3,
+  "unreviewed_ids": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G25"
+  ],
+  "status_counts": {
+    "ok": 25
+  },
+  "modes": [
+    "controlled_iot"
+  ],
+  "judge_model": "gpt-4.1-mini",
+  "deepeval_version": "4.3.5",
+  "metrics": {
+    "candidate_recall": {
+      "mean": 0.9055916859497423,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "final_precision_at_k": {
+      "mean": 0.92,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "final_recall_at_k": {
+      "mean": 0.2804561627630681,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "hit_at_1": {
+      "mean": 0.96,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "hit_at_3": {
+      "mean": 1,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "initial_precision_at_k": {
+      "mean": 0.6666666666666666,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "initial_recall_at_k": {
+      "mean": 0.20248502279192815,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "mrr_at_3": {
+      "mean": 0.98,
+      "scored_n": 25,
+      "total_n": 25
+    }
+  },
+  "judge_metrics": {
+    "answer_relevancy": {
+      "mean": 1.0,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "contextual_precision": {
+      "mean": 0.96,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "contextual_recall": {
+      "mean": 0.8673333333333333,
+      "scored_n": 25,
+      "total_n": 25
+    },
+    "faithfulness": {
+      "mean": 0.984,
+      "scored_n": 25,
+      "total_n": 25
+    }
+  },
+  "notes": [
+    "RR@3 averaged over queries is MRR@3.",
+    "Initial metrics use first collection retrieval. Final metrics use context identity where resolvable.",
+    "Candidate recall is recall over the union of raw retrieved document IDs; not final Recall@k.",
+    "Fixed-k precision penalizes unfilled slots. Empty relevance set: recall undefined.",
+    "Quality means are conditional on valid scores. Report workflow status separately.",
+    "No custom correctness, composite quality or noise metric is computed."
+  ]
+}

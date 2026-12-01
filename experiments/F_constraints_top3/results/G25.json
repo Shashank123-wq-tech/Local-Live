@@ -1,0 +1,52 @@
+{
+  "id": "G25",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.25,
+    "candidate_recall": 0.5,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.5
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without including any irrelevant information. It precisely lists coffee and dining venues with the requested details, adhering strictly to the criteria. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.0013076
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0019048000000000001
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the nodes in retrieval contexts are perfectly ranked with relevant nodes appearing first. The first node, ranked 1st, provides detailed information about a coffee venue with a high rating and close distance, while the second node, ranked 2nd, offers relevant details about a dining venue meeting the criteria. There are no irrelevant nodes ranked above these, ensuring optimal contextual precision.",
+      "evaluation_cost": 0.001238
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.6,
+      "reason": "The score is 0.60 because sentences 1 and 3 in the expected output are well-supported by nodes 1 and 2 in the retrieval context, which provide matching details for Railroad Coffee Co. and Fuji Noodle House, as well as snapshot and rating provenance information. However, sentences 2 and 4 mention Halo Espresso Bar and Mango Mirchi Restaurant, which are not found in any retrieval context nodes, reducing the overall recall completeness.",
+      "evaluation_cost": 0.001208
+    }
+  },
+  "trace_sha256": "d4949667a962f64f77c182ca087edb5f9dd7214ea67bf3c7bcd2cb3ae465c237",
+  "elapsed_seconds": 179.0534314889992,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e35173593f",
+    "chinese restaurant/6689db9524b447e351737edc"
+  ],
+  "usage": {
+    "prompt_tokens": 1860,
+    "completion_tokens": 2145,
+    "reasoning_tokens": 1725
+  }
+}

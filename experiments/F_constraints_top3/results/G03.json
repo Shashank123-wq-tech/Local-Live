@@ -1,0 +1,53 @@
+{
+  "id": "G03",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.17647058823529413,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.17647058823529413
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, indicating perfect relevancy.",
+      "evaluation_cost": 0.0017748
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.002328
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about moving services are ranked higher than any irrelevant nodes, with the first three nodes precisely matching the requested names, addresses, and distances. There are no irrelevant nodes ranked above relevant ones, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012924000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including the addresses and distances of the moving services, as well as the note about snapshot-supported results indicated by the 'frozen_snapshot' source in all nodes. There are no unsupported sentences, demonstrating complete alignment with the retrieval context.",
+      "evaluation_cost": 0.0011812
+    }
+  },
+  "trace_sha256": "3433a88523d056d778e71f3354313d814530962c384d6c599bc9d4c5792dd09f",
+  "elapsed_seconds": 129.16225155700067,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "moving and storage service/6689db8a24b447e3517378dd",
+    "moving and storage service/6689db8a24b447e3517378cc",
+    "moving and storage service/6689db8a24b447e3517378aa"
+  ],
+  "usage": {
+    "prompt_tokens": 2292,
+    "completion_tokens": 1229,
+    "reasoning_tokens": 923
+  }
+}

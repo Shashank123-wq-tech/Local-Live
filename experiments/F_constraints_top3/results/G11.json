@@ -1,0 +1,53 @@
+{
+  "id": "G11",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.5,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.1
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully meets the input requirements with no irrelevant information, providing accurate and concise details about yoga studios as requested.",
+      "evaluation_cost": 0.0013108000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0030656
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about yoga studios with ratings above 4.5 and within the specified distance are ranked higher than any irrelevant nodes, which are absent here. For example, the first node clearly gives details about 'Yoga Tree Bay Dundas' with a rating of 4.7 and a distance of 0.228 km, perfectly matching the input criteria. Similarly, the second and third nodes also provide precise and relevant information about qualifying yoga studios. Since there are no irrelevant nodes ranked above these relevant ones, the contextual precision is perfect.",
+      "evaluation_cost": 0.0014800000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding nodes in the retrieval context: sentences 1-3 match nodes 1-3 with exact business names, addresses, distances, and ratings, while sentence 4 is supported by the 'source' and 'rating_provenance' fields in all nodes indicating snapshot-supported results and unknown prior rating provenance. There are no unsupported sentences, reflecting perfect alignment with the retrieval context.",
+      "evaluation_cost": 0.0013208000000000002
+    }
+  },
+  "trace_sha256": "12adfa5bc4731f7924964243bc997e931d3530474deb88a938318ef751bbce63",
+  "elapsed_seconds": 130.4440438749998,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "yoga studio/6689dbb224b447e351738c58",
+    "yoga studio/6689dbb224b447e351738c5e",
+    "yoga studio/6689dbb224b447e351738c78"
+  ],
+  "usage": {
+    "prompt_tokens": 2602,
+    "completion_tokens": 1584,
+    "reasoning_tokens": 1216
+  }
+}
