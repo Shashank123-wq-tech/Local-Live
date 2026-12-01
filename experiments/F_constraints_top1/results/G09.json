@@ -1,0 +1,52 @@
+{
+  "id": "G09",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.075,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.075
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input request accurately and concisely, listing relevant gift shops with correct details and distances. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.001454
+    },
+    "faithfulness": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about gift shops are ranked higher than any irrelevant nodes, with the first node detailing 'Canadian Naturalist' at rank 1, the second node 'The 5Fifty5 Shop at SickKids' at rank 2, and the third node 'Canada Gifts' at rank 3. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013664
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including precise names, addresses, and distances. Additionally, the note about snapshot-supported results aligns with the 'frozen_snapshot' source in all nodes, confirming complete and accurate attribution.",
+      "evaluation_cost": 0.0011704000000000003
+    }
+  },
+  "trace_sha256": "f392776b5ae2c7bf7c29fc644f39c0bbab43c0b9fb363ccf3cf9310ee9b44658",
+  "elapsed_seconds": 28.12746409800002,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gift shop/6689db9f24b447e351738375",
+    "gift shop/6689db9f24b447e3517383cf",
+    "gift shop/6689db9f24b447e35173839d"
+  ],
+  "usage": {
+    "prompt_tokens": 2645,
+    "completion_tokens": 999,
+    "reasoning_tokens": 708
+  }
+}

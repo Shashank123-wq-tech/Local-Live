@@ -1,0 +1,53 @@
+{
+  "id": "G19",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.17647058823529413,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.17647058823529413
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three optometrists within 3 km, ordered by proximity, including names, addresses, and distances. There are no irrelevant statements, making the answer precise and on point.",
+      "evaluation_cost": 0.0014560000000000003
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context. Great job maintaining accuracy!",
+      "evaluation_cost": 0.0024108000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about optometrists near the specified location are ranked higher than any irrelevant nodes, with the first node giving the closest optometrist at 0.0797 km, followed by the second and third nodes at 0.382 km and 0.388 km respectively. There are no irrelevant nodes ranked above relevant ones, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013544
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 in the expected output are well supported by nodes 1 to 3 in the retrieval context, which provide matching names, addresses, and distances. However, the final sentence about the results being snapshot-supported and not current is not found in any node, reducing the overall recall.",
+      "evaluation_cost": 0.0011736000000000001
+    }
+  },
+  "trace_sha256": "83488d67b0d77ea172e8d12b369a27a74fb9cf2e4523f067cf01dac2cfcf904f",
+  "elapsed_seconds": 35.22620930899984,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "optometrist/6689db6124b447e351735df9",
+    "optometrist/6689db6124b447e351735e0b",
+    "optometrist/6689db6124b447e351735e05"
+  ],
+  "usage": {
+    "prompt_tokens": 2211,
+    "completion_tokens": 1106,
+    "reasoning_tokens": 817
+  }
+}

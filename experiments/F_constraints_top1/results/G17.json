@@ -1,0 +1,53 @@
+{
+  "id": "G17",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.13636363636363635,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13636363636363635
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three dentists near the specified location with correct details and ordering. There are no irrelevant statements, making the answer perfectly relevant and concise.",
+      "evaluation_cost": 0.0013568
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "evaluation_cost": 0.0026572
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about dentists are ranked higher than any irrelevant nodes, with the first node detailing 'Central Dental Group' at 0.113 km, the second node 'Bright Edge Dentistry' at 0.151 km, and the third node 'Dr Steven & Dr Jonathan Stern Dentistry' at 0.195 km, perfectly matching the expected output. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013708000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including business names, addresses, and distances. Additionally, the note about snapshot-supported results matches the 'source': 'frozen_snapshot' attribute in all nodes, confirming full alignment with the retrieval context.",
+      "evaluation_cost": 0.001278
+    }
+  },
+  "trace_sha256": "52947c2b9c3413b27df30ceb95917647e51d84f558a8c8efffd3f5b392878419",
+  "elapsed_seconds": 34.450199400999736,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dentist/6689db5f24b447e351735c56",
+    "dentist/6689db5f24b447e351735cac",
+    "dentist/6689db5f24b447e351735d03"
+  ],
+  "usage": {
+    "prompt_tokens": 2290,
+    "completion_tokens": 1331,
+    "reasoning_tokens": 1088
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "G15",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.2
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely lists up to three bakeries within 2 km that are open at Saturday 09:00, includes names, addresses, and distances, and adheres strictly to the constraints given. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.0012072
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.7142857142857143,
+      "reason": "The score is 0.71 because the actual output incorrectly states that only two bakeries lie within 2 km and open at 9 a.m. on Saturday, while the retrieval context lists three bakeries including Golden Wheat Bakery & Pastry, which opens at 6:30 a.m., contradicting the claim about opening times and number of bakeries.",
+      "evaluation_cost": 0.002324
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that confirm Saturday 09:00 opening hours and proximity are ranked at the top (nodes 1 to 3), with no irrelevant nodes preceding them. This perfect ordering ensures maximum contextual precision.",
+      "evaluation_cost": 0.001496
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each bakery listed in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including names, addresses, distances, and Saturday opening hours. Additionally, the note about snapshot-supported results aligns with the 'frozen_snapshot' source indicated in all nodes, confirming complete and accurate attribution.",
+      "evaluation_cost": 0.0013512
+    }
+  },
+  "trace_sha256": "bf1f0d98963da1453262de38560dda0de551c18fe961d981b3d6a6f34167f239",
+  "elapsed_seconds": 46.95876085300006,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "bakery/6689db4a24b447e351734dbc",
+    "bakery/6689db4a24b447e351734d7b",
+    "bakery/6689db4a24b447e351734e1d"
+  ],
+  "usage": {
+    "prompt_tokens": 2314,
+    "completion_tokens": 1350,
+    "reasoning_tokens": 1092
+  }
+}

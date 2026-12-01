@@ -1,0 +1,133 @@
+{
+  "tests": 9,
+  "public_query_parse_checks": 25,
+  "snapshot_contract_consistency": [
+    {
+      "id": "G01",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G02",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G03",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G04",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G05",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G06",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G07",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G08",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G09",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G10",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G11",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G12",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G13",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G14",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G15",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G16",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G17",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G18",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G19",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G20",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G21",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G22",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G23",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G24",
+      "preferred_match": true,
+      "eligible_match": true
+    },
+    {
+      "id": "G25",
+      "preferred_match": true,
+      "eligible_match": true
+    }
+  ],
+  "note": "Offline contract consistency is not independent reference verification or a live workflow test. No paid API or Docker/MongoDB execution performed.",
+  "prepared_variants_syntax_checked": 11
+}

@@ -1,0 +1,51 @@
+{
+  "id": "G23",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 1.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.7142857142857143,
+      "reason": "The score is 0.71 because the response mostly addresses the input by listing pharmacies with the required criteria, but it includes irrelevant statements about incomplete search coverage and uncertainty about result completeness, which do not pertain to the final output. These irrelevant parts prevent a higher score, though the core information remains relevant and mostly accurate.",
+      "evaluation_cost": 0.0011684
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.00159
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts is relevant and ranked highest, providing detailed and accurate information about a pharmacy open on Monday at 11:00 near the specified location. There are no irrelevant nodes ranked above it, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0009104000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.3333333333333333,
+      "reason": "The score is 0.33 because only the first sentence of the expected output is directly supported by node 1 in the retrieval context, which provides the pharmacy name, address, distance, and opening hours. However, the subsequent sentences about the number of supported results and the nature of the snapshot-supported results are not found in any retrieval node, lowering the overall recall.",
+      "evaluation_cost": 0.0008312
+    }
+  },
+  "trace_sha256": "79e0ee61adfc121e222947a136158874a0fa95fb319fb54154323939d50e5e5c",
+  "elapsed_seconds": 40.98933309599988,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "pharmacy/6689db7824b447e351736df2"
+  ],
+  "usage": {
+    "prompt_tokens": 1503,
+    "completion_tokens": 1141,
+    "reasoning_tokens": 883
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "G21",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.25,
+    "candidate_recall": 0.5,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.25
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three nearby golf venues with names, addresses, and straight-line distances, adhering strictly to the location and category constraints without including irrelevant information.",
+      "evaluation_cost": 0.0012452000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0018964000000000001
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in the retrieval contexts, which is relevant, is ranked highest and provides precise details matching the expected output, such as the name 'Donalda Club', its address, and accurate distance. The subsequent nodes, which are irrelevant, are correctly ranked lower despite containing similar types of information, ensuring no irrelevant nodes precede relevant ones.",
+      "evaluation_cost": 0.0013588
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because only the third sentence about Donalda Club matches node 1 in the retrieval context, while the first two sentences and the final disclaimer sentence have no corresponding information in any of the three nodes.",
+      "evaluation_cost": 0.0012980000000000001
+    }
+  },
+  "trace_sha256": "3ec589765cb8402aefb5b750f3ebdfe4c3c16cb877fa2cdae44648f91a2fc2ba",
+  "elapsed_seconds": 52.3560002840004,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "golf club/6689dc4a24b447e35173cf2d",
+    "golf club/6689dc4a24b447e35173cf32",
+    "golf club/6689dc4a24b447e35173cf39"
+  ],
+  "usage": {
+    "prompt_tokens": 2075,
+    "completion_tokens": 2682,
+    "reasoning_tokens": 2510
+  }
+}

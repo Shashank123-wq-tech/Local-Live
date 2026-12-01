@@ -1,0 +1,53 @@
+{
+  "id": "G02",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.5,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.75
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without including any irrelevant information. It precisely lists shawarma restaurants meeting the criteria, showing names, addresses, distances, and ratings as requested. There are no extraneous statements, so the score cannot be higher.",
+      "evaluation_cost": 0.0022228000000000005
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0024540000000000005
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about shawarma restaurants with the required ratings and distances are ranked higher than any irrelevant nodes, which are absent here. Specifically, the first node details 'Majestic Shawarma' with a rating of 5.0 and a distance of 2.1707 km, the second node covers 'Mr Zagros' with a rating of 4.5 and a distance of 1.883 km, and the third node includes 'Osmow's Shawarma' with a rating of 4.3 and a distance of 0.613 km. Since there are no irrelevant nodes ranked above these relevant ones, the precision is perfect.",
+      "evaluation_cost": 0.0015396000000000003
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each shawarma restaurant listed in the expected output directly corresponds to detailed information in nodes 1, 2, and 3 of the retrieval context, including names, addresses, distances, and ratings. Additionally, the note about snapshot-supported results and unknown rating provenance is fully supported by the metadata present in all nodes. There are no unsupported elements, making the recall complete and accurate.",
+      "evaluation_cost": 0.0012720000000000001
+    }
+  },
+  "trace_sha256": "261f7fb78525e707e9b9c1a322cb4d26875c789d4543f809790e9bf940f510cb",
+  "elapsed_seconds": 35.588083933000235,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "shawarma restaurant/6689dbc624b447e3517394b4",
+    "shawarma restaurant/6689dbc624b447e351739513",
+    "shawarma restaurant/6689dbc624b447e3517394fd"
+  ],
+  "usage": {
+    "prompt_tokens": 2053,
+    "completion_tokens": 1458,
+    "reasoning_tokens": 1112
+  }
+}

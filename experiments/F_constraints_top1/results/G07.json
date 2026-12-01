@@ -1,0 +1,53 @@
+{
+  "id": "G07",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.16666666666666666,
+    "candidate_recall": 0.8333333333333334,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.25
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It correctly filters, ranks, and presents the Chinese restaurants as requested, making the answer perfectly relevant.",
+      "evaluation_cost": 0.00177
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0026432
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first two nodes in retrieval contexts, ranked 1st and 2nd, correctly provide relevant Chinese restaurants with matching names, addresses, ratings, and distances as expected. The third node, ranked 3rd, is irrelevant since it does not support the expected third restaurant in the output, justifying its lower rank. This clear separation of relevant nodes above the irrelevant one ensures perfect contextual precision.",
+      "evaluation_cost": 0.0014700000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 and 2 are well-supported by nodes 1 and 2 in the retrieval context, including detailed names, addresses, distances, and ratings. Sentence 3, however, references a restaurant not found in any node, with node 3 listing a different establishment, which lowers the overall recall. The mention of snapshot-supported results and rating provenance is accurately drawn from node 1, reinforcing the partial support.",
+      "evaluation_cost": 0.0013432000000000001
+    }
+  },
+  "trace_sha256": "7e4e18b18dad3417c5776be9a19e686b13d93f64fe0c00129daae9a9cc9d4ce7",
+  "elapsed_seconds": 30.832487463000234,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "chinese restaurant/6689db9524b447e351737ec6",
+    "chinese restaurant/6689db9524b447e351737edb",
+    "chinese restaurant/6689db9524b447e351737ea8"
+  ],
+  "usage": {
+    "prompt_tokens": 2181,
+    "completion_tokens": 1179,
+    "reasoning_tokens": 779
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "G22",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.6666666666666666,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.6666666666666666
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully meets the input requirements with no irrelevant information. It precisely lists qualifying coffee venues with all requested details, maintaining focus and accuracy.",
+      "evaluation_cost": 0.0012380000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete faithfulness.",
+      "evaluation_cost": 0.0020532000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all relevant nodes in the retrieval contexts are ranked higher than any irrelevant nodes, with the first node detailing 'Coffee Lunar' and the second node detailing 'HotBlack Coffee', both providing explicit outdoor seating evidence such as 'a patio dishing up pastries & brunch.' and 'a small back patio.' respectively. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012352
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 and 2 are well-supported by nodes 1 and 2 in the retrieval context, including names, addresses, ratings, and descriptions. Sentence 3 about Sicilian Sidewalk Cafe lacks any supporting node, reducing the overall recall. Additionally, the note about stored-rating provenance aligns with node 1's information, reinforcing the partial support.",
+      "evaluation_cost": 0.0010532000000000002
+    }
+  },
+  "trace_sha256": "98c8076e56b26739365c30358a199060351ba434eccc346888c15c62ffda439e",
+  "elapsed_seconds": 39.92678808599976,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359d3",
+    "coffee shop/6689db5b24b447e35173596b"
+  ],
+  "usage": {
+    "prompt_tokens": 1820,
+    "completion_tokens": 1502,
+    "reasoning_tokens": 1149
+  }
+}

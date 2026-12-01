@@ -1,0 +1,53 @@
+{
+  "id": "G20",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.057692307692307696,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.057692307692307696
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the query with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, reflecting perfect relevancy.",
+      "evaluation_cost": 0.0017556
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0028152000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about massage therapists with the required rating and location are ranked higher than any irrelevant nodes, which are absent. The first three nodes each provide complete and accurate details matching the input criteria, such as names, addresses, stored ratings of 5.0, and straight-line distances within 3 km, justifying the perfect score.",
+      "evaluation_cost": 0.0014392
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all sentences in the expected output are directly supported by corresponding nodes in the retrieval context: sentences 1-3 match nodes 1-3 with exact business names, addresses, distances, and ratings, while sentence 4 is supported by the shared 'source' and 'rating_provenance' fields across all nodes. There are no unsupported sentences, indicating complete alignment with the retrieval context.",
+      "evaluation_cost": 0.001336
+    }
+  },
+  "trace_sha256": "adbc822ee1763c02d1972903a26259747da8aee94c86209e25ee3e4ff7a2b8fb",
+  "elapsed_seconds": 48.323144132999914,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "massage therapist/6689db6224b447e351735eb6",
+    "massage therapist/6689db6224b447e351735ecc",
+    "massage therapist/6689db6224b447e351735eb8"
+  ],
+  "usage": {
+    "prompt_tokens": 2831,
+    "completion_tokens": 1741,
+    "reasoning_tokens": 1310
+  }
+}

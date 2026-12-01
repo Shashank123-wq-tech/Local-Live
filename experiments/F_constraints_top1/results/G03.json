@@ -1,0 +1,53 @@
+{
+  "id": "G03",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.17647058823529413,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.17647058823529413
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three moving services near the specified location with accurate details and correct ordering. There are no irrelevant statements, making the answer perfectly relevant and concise.",
+      "evaluation_cost": 0.0014868
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0023476
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about moving services are ranked higher than any irrelevant nodes, with the first node giving precise details about 'We Move GTA - Office Movers Toronto' at rank 1, the second node about 'Big City Movers' at rank 2, and the third node about 'Max Moving|' at rank 3. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013332
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to detailed information found in nodes 1, 2, and 3 of the retrieval context, including company names, addresses, and precise straight-line distances. Additionally, the note about snapshot-supported results matches the 'source': 'frozen_snapshot' attribute present in all these nodes, confirming full alignment and comprehensive support from the retrieval context.",
+      "evaluation_cost": 0.00127
+    }
+  },
+  "trace_sha256": "37de368e1a05f4f97a92f25f4e61ed077b4808e69d06bbbf7388e10c8ecc42cb",
+  "elapsed_seconds": 32.055231680999896,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "moving and storage service/6689db8a24b447e3517378dd",
+    "moving and storage service/6689db8a24b447e3517378cc",
+    "moving and storage service/6689db8a24b447e3517378aa"
+  ],
+  "usage": {
+    "prompt_tokens": 2284,
+    "completion_tokens": 1954,
+    "reasoning_tokens": 1698
+  }
+}

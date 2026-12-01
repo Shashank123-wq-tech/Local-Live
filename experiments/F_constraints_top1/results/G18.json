@@ -1,0 +1,52 @@
+{
+  "id": "G18",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.08823529411764706,
+    "candidate_recall": 0.7647058823529411,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.08823529411764706
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete faithfulness.",
+      "evaluation_cost": 0.0024732
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about coffee venues near the specified location are ranked higher than any irrelevant nodes, with the first node giving precise details about 'Pilot Coffee Roasters' at rank 1, the second node about '% Arabica (Union Station)' at rank 2, and the third node about 'Tim Hortons' at rank 3. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013936
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each coffee venue listed in the expected output directly corresponds to information found in nodes 1, 2, and 3 of the retrieval context, including names, addresses, and distances. Additionally, the note about snapshot-supported results matches the 'source': 'frozen_snapshot' attribute present in all these nodes, confirming complete alignment with the retrieval context.",
+      "evaluation_cost": 0.0011616
+    }
+  },
+  "trace_sha256": "df20f046bca8873901aaff4fa31a5b68a48fb1dcb1ea7eb53f7aedb4cce9f3b8",
+  "elapsed_seconds": 36.79607640799986,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359f3",
+    "coffee shop/6689db5b24b447e351735989",
+    "coffee shop/6689db5b24b447e3517359b3"
+  ],
+  "usage": {
+    "prompt_tokens": 2432,
+    "completion_tokens": 1006,
+    "reasoning_tokens": 710
+  }
+}

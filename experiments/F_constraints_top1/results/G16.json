@@ -1,0 +1,53 @@
+{
+  "id": "G16",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.2
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the query with accurate, relevant information and no irrelevant statements, providing exactly what was requested in a clear and concise manner.",
+      "evaluation_cost": 0.0018672
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0027476
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about Indian restaurants with the required ratings and distances are ranked higher than any irrelevant nodes, which are absent here. Specifically, the first node details 'Rikki Tikki' with a high rating and close distance, the second node describes 'Roti Mahal Indian Cuisine' similarly well-ranked, and the third node presents 'My Roti Place/My Dosa Place' appropriately ranked. Since there are no irrelevant nodes ranked above these relevant nodes, the precision is perfect.",
+      "evaluation_cost": 0.0014716000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding node(s) in the retrieval context: sentences 1, 2, and 3 match nodes 1, 2, and 3 respectively with exact restaurant names, addresses, distances, and ratings, while the final sentence about snapshot-supported results is corroborated by the 'source' and 'rating_provenance' fields present in all nodes. There are no unsupported elements, indicating perfect alignment with the retrieval context.",
+      "evaluation_cost": 0.0014764
+    }
+  },
+  "trace_sha256": "a4c6ddea48f8eadcbf75d578e3a8fbf37f437742900e1aca94e8f97d6725da48",
+  "elapsed_seconds": 55.198289640999974,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "indian restaurant/6689db5924b447e35173593b",
+    "indian restaurant/6689db5924b447e351735848",
+    "indian restaurant/6689db5924b447e351735938"
+  ],
+  "usage": {
+    "prompt_tokens": 2296,
+    "completion_tokens": 1015,
+    "reasoning_tokens": 657
+  }
+}

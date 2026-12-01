@@ -1,0 +1,52 @@
+{
+  "id": "G25",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.25,
+    "candidate_recall": 0.5,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.5
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It correctly lists coffee and dining venues with the requested details and sorting criteria. There are no irrelevant statements, which justifies the perfect score.",
+      "evaluation_cost": 0.0011268000000000003
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "evaluation_cost": 0.0017904000000000002
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all relevant nodes in the retrieval contexts are ranked higher than any irrelevant nodes, with the first node detailing 'Railroad Coffee Co.' as a coffee venue with a high rating and close distance, and the second node describing 'Fuji Noodle House' as a dining venue meeting the criteria. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012384000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.4,
+      "reason": "The score is 0.40 because while sentences 1 and 3 about Railroad Coffee Co. and Fuji Noodle House are supported by nodes 1 and 2 in the retrieval context, sentences 2 and 4 about Halo Espresso Bar and Mango Mirchi Restaurant lack any supporting nodes. Additionally, the explanation about snapshot-supported results and rating provenance is not found in any retrieval context node, reducing overall recall.",
+      "evaluation_cost": 0.0011272
+    }
+  },
+  "trace_sha256": "747936b37236561fc539a05efc3ff9634285157afc5ab4687cd96f27e669cedb",
+  "elapsed_seconds": 35.94316948799997,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e35173593f",
+    "chinese restaurant/6689db9524b447e351737edc"
+  ],
+  "usage": {
+    "prompt_tokens": 1841,
+    "completion_tokens": 1414,
+    "reasoning_tokens": 1123
+  }
+}

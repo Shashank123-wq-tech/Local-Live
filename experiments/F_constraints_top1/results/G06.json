@@ -1,0 +1,53 @@
+{
+  "id": "G06",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.13636363636363635,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13636363636363635
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three nearby libraries with names, addresses, and distances, adhering strictly to the specified constraints. There are no irrelevant statements, making the answer perfectly relevant and concise.",
+      "evaluation_cost": 0.0013624000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0026216
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about libraries near the specified location are ranked higher than any irrelevant nodes, ensuring perfect ordering. Each of the top three nodes clearly includes the library name, address, and precise straight-line distance, matching the input requirements exactly, which justifies the perfect score with no room for improvement.",
+      "evaluation_cost": 0.001386
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 are well supported by nodes 1 to 3 in the retrieval context, accurately reflecting library names, addresses, and distances. However, the final sentence about snapshot-supported results is not found in any node, reducing the overall recall completeness.",
+      "evaluation_cost": 0.001212
+    }
+  },
+  "trace_sha256": "041a0ce04141b7ea636569525756f6dbadfe66edb1e3fb3672fb75ac2a964792",
+  "elapsed_seconds": 28.947092638999948,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "library/6689dbbe24b447e35173919f",
+    "library/6689dbbe24b447e3517391cb",
+    "library/6689dbbe24b447e351739192"
+  ],
+  "usage": {
+    "prompt_tokens": 2267,
+    "completion_tokens": 803,
+    "reasoning_tokens": 495
+  }
+}

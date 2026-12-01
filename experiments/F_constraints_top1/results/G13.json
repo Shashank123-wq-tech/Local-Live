@@ -1,0 +1,53 @@
+{
+  "id": "G13",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.06521739130434782,
+    "candidate_recall": 0.9782608695652174,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.06521739130434782
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the request by listing up to three nearby dance schools with names, addresses, and straight-line distances, adhering strictly to the input constraints. There are no irrelevant statements, which justifies the perfect relevancy score.",
+      "evaluation_cost": 0.0013212000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0023144000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about dance schools near the specified location are ranked higher than any irrelevant nodes, with the first node detailing 'Dance TEQ Centre' at 0.59 km, the second node 'The Fame Lee Dance Company' at 0.91 km, and the third node 'Argentine Tango Toronto by Bulent & Lina' at 1.01 km. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013400000000000003
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each dance school listed in sentences 1 to 3 directly corresponds to nodes 1 to 3 in the retrieval context, including matching names, addresses, and distances. Additionally, the note about snapshot-supported results aligns with the 'frozen_snapshot' source in all nodes, confirming complete and accurate attribution.",
+      "evaluation_cost": 0.0011276
+    }
+  },
+  "trace_sha256": "a9f945b1750a1ae662c2abedc5c9e878e04c3a112cc6df93ab5d89c52bed85da",
+  "elapsed_seconds": 34.17965823900022,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dance school/6689db5324b447e35173541b",
+    "dance school/6689db5324b447e351735426",
+    "dance school/6689db5324b447e3517354a2"
+  ],
+  "usage": {
+    "prompt_tokens": 2591,
+    "completion_tokens": 1199,
+    "reasoning_tokens": 885
+  }
+}

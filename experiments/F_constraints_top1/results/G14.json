@@ -1,0 +1,52 @@
+{
+  "id": "G14",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.07142857142857142,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.07142857142857142
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.875,
+      "reason": "The score is 0.88 because the contradictions indicate that the claim about Gold Tiger Karate Dojo's location and distance is accurate, showing no real contradictions, which supports a high faithfulness score.",
+      "evaluation_cost": 0.0029004000000000005
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about martial arts schools with the required ratings and distances are ranked higher than any irrelevant nodes, which are absent. Specifically, the first node details 'WingTsun Toronto' with a 5.0 rating and 0.564 km distance, the second node covers 'Gold Tiger Karate Dojo' with a 5.0 rating and 1.384 km distance, and the third node includes 'Aikido Tendokai' also with a 5.0 rating and 1.384 km distance. Since there are no irrelevant nodes ranked above these, the precision is perfect.",
+      "evaluation_cost": 0.0014816
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output is directly supported by corresponding nodes in the retrieval context: sentences 1 to 3 match nodes 1 to 3 respectively with exact details on names, addresses, distances, and ratings, while sentence 4 is supported by the shared metadata across all nodes indicating snapshot status and unknown rating provenance. There are no unsupported sentences, reflecting perfect alignment with the retrieval context.",
+      "evaluation_cost": 0.0012528
+    }
+  },
+  "trace_sha256": "f6bd3e6be1b14dcdb4c493135adf934ace6234c5179b16c315f71fd97bea8b38",
+  "elapsed_seconds": 42.09459735199971,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "martial arts school/6689db5124b447e351735303",
+    "martial arts school/6689db5124b447e351735359",
+    "martial arts school/6689db5124b447e351735363"
+  ],
+  "usage": {
+    "prompt_tokens": 2708,
+    "completion_tokens": 1244,
+    "reasoning_tokens": 878
+  }
+}

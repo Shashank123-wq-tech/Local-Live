@@ -1,0 +1,53 @@
+{
+  "id": "G12",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.07142857142857142,
+    "candidate_recall": 0.14285714285714285,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.10714285714285714
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the query with accurate, relevant information and no irrelevant statements. It is not higher because 1.00 is the maximum score, reflecting perfect relevancy.",
+      "evaluation_cost": 0.0019488
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0025356000000000007
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked higher despite being irrelevant, as the first node mentions a store within 4 km with a high rating but not used in the expected output, the second node is close to the distance limit but excluded, and the third node has a good rating and proximity yet is also excluded. This misranking of irrelevant nodes above any relevant ones leads to the lowest possible score.",
+      "evaluation_cost": 0.0013048
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because while the overall rating provenance and snapshot nature of the data are accurately reflected from all nodes in the retrieval context, the specific furniture store names and addresses in the expected output do not match any of the corresponding nodes (nodes 1, 2, and 3). This mismatch in key details significantly lowers the contextual recall despite some alignment in metadata.",
+      "evaluation_cost": 0.0011756000000000002
+    }
+  },
+  "trace_sha256": "9553882ed16a0a8044fbf50e800e90ac6d0d97e0953e11f49217d48c085268f4",
+  "elapsed_seconds": 36.41080715499993,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "antique furniture store/6689dc1924b447e35173bab7",
+    "antique furniture store/6689dc1924b447e35173babd",
+    "antique furniture store/6689dc1924b447e35173bac2"
+  ],
+  "usage": {
+    "prompt_tokens": 2070,
+    "completion_tokens": 1894,
+    "reasoning_tokens": 1526
+  }
+}

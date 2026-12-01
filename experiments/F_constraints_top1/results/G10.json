@@ -1,0 +1,51 @@
+{
+  "id": "G10",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.09090909090909091,
+    "candidate_recall": 0.09090909090909091,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 0.09090909090909091
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without including any irrelevant information. It precisely filters, ranks, and presents the hair salons as requested, demonstrating complete relevancy.",
+      "evaluation_cost": 0.0009312000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions; the actual output fully aligns with the retrieval context.",
+      "evaluation_cost": 0.001476
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts is highly relevant, providing detailed and accurate information about a qualifying hair salon, including its name, address, rating, and distance. There are no irrelevant nodes ranked above it, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0009036000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because only the information about HairByKeith in sentence 2 and the note about snapshot-supported results in sentence 4 are supported by node 1 in the retrieval context, while details about Barbara Beauty Salon and Forest Hill Hair Salon in sentences 1 and 3 are not present in the retrieval context.",
+      "evaluation_cost": 0.0009504
+    }
+  },
+  "trace_sha256": "d145788f9eb42bc04ef8d7245b0a46ec9d12333d01de06a91e88c18791e23b53",
+  "elapsed_seconds": 30.197180205999757,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "hairdresser/6689dc5624b447e35173d3db"
+  ],
+  "usage": {
+    "prompt_tokens": 1472,
+    "completion_tokens": 1068,
+    "reasoning_tokens": 833
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "G24",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.015873015873015872,
+    "candidate_recall": 0.5873015873015873,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.047619047619047616
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It precisely lists qualifying coffee venues and bakeries with the requested details, adhering strictly to the constraints provided.",
+      "evaluation_cost": 0.0016508000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0030208000000000006
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that mention qualifying coffee venues and bakeries with appropriate ratings and distances are ranked before any irrelevant nodes, ensuring perfect ordering. There are no irrelevant nodes ranked higher than relevant ones, which justifies the perfect score. This reflects excellent precision in ranking relevant information at the top.",
+      "evaluation_cost": 0.0016168000000000003
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because each sentence in the expected output directly corresponds to information found in nodes 1 through 4 in the retrieval context, including venue names, addresses, distances, and ratings, and the note about snapshot-supported results matches the provenance details in all nodes. There are no unsupported sentences, indicating complete alignment with the retrieval context.",
+      "evaluation_cost": 0.0014680000000000001
+    }
+  },
+  "trace_sha256": "1fae5dafdeb7e1c552aa168d847040a747eeeddbba05bdb6682d7671ab69506f",
+  "elapsed_seconds": 44.09297430600009,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359f3",
+    "coffee shop/6689db5b24b447e351735a02",
+    "bakery/6689db4a24b447e351734df5",
+    "bakery/6689db4a24b447e351734e60"
+  ],
+  "usage": {
+    "prompt_tokens": 2981,
+    "completion_tokens": 1451,
+    "reasoning_tokens": 1084
+  }
+}

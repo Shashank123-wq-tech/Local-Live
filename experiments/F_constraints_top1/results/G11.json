@@ -1,0 +1,43 @@
+{
+  "id": "G11",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.5,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.6,
+      "reason": "The score is 0.60 because the response incorrectly limits the search to the 'yoga instructor' collection instead of searching across all collections for yoga studios as requested, and it also mentions not covering all collections which contradicts the input instructions. However, it still attempts to address the location and rating criteria, which justifies the moderate score.",
+      "evaluation_cost": 0.0010856000000000001
+    },
+    "faithfulness": {
+      "status": "not_applicable_no_context",
+      "score": null
+    },
+    "contextual_precision": {
+      "status": "not_applicable_no_context",
+      "score": null
+    },
+    "contextual_recall": {
+      "status": "not_applicable_no_context",
+      "score": null
+    }
+  },
+  "trace_sha256": "29e4e3e7a7b4bd64339189d3270e27c2f211eac8c4f2f2c5c1723f0b3b0141fc",
+  "elapsed_seconds": 28.70274867599983,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [],
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 964,
+    "reasoning_tokens": 776
+  }
+}
