@@ -1,0 +1,53 @@
+{
+  "id": "G13",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.06521739130434782,
+    "candidate_recall": 0.06521739130434782,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.06521739130434782
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8571428571428571,
+      "reason": "The score is 0.86 because the response correctly lists dance schools with their addresses and distances as requested, but includes data source information that is not directly relevant to the user's query, preventing a higher score.",
+      "evaluation_cost": 0.0010716000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0021520000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about dance schools are ranked higher than any irrelevant nodes, with the first node detailing 'Dance TEQ Centre' at rank 1, the second node 'The Fame Lee Dance Company' at rank 2, and the third node 'Argentine Tango Toronto by Bulent & Lina' at rank 3. There are no irrelevant nodes ranked above these, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012076
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 in the expected output are well supported by nodes 1 to 3 in the retrieval context, respectively, but the final sentence about snapshot-supported results is not found in any node, leading to partial but not complete recall.",
+      "evaluation_cost": 0.0010176000000000002
+    }
+  },
+  "trace_sha256": "6d146b7ac518326fa57761f98d91a0095f6573fe42b324abc70b262a0d293899",
+  "elapsed_seconds": 22.275451974999896,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dance school/6689db5324b447e35173541b",
+    "dance school/6689db5324b447e351735426",
+    "dance school/6689db5324b447e3517354a2"
+  ],
+  "usage": {
+    "prompt_tokens": 1868,
+    "completion_tokens": 1939,
+    "reasoning_tokens": 1720
+  }
+}

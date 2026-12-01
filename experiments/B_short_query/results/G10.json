@@ -1,0 +1,53 @@
+{
+  "id": "G10",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.18181818181818182,
+    "candidate_recall": 0.18181818181818182,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.18181818181818182
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.5714285714285714,
+      "reason": "The score is 0.57 because the response includes necessary information about hair salons but fails to provide distance data crucial for ranking and filtering, and includes irrelevant data source details. However, it correctly filters by rating and location, which justifies the moderate score.",
+      "evaluation_cost": 0.0012336
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.7142857142857143,
+      "reason": "The score is 0.71 because the actual output incorrectly states that the distances to BC Hair Salon and Goa Hair Salon Eglinton are unavailable, despite the retrieval context providing estimated travel times of 1.4 and 1.5 minutes respectively, indicating the distances are indeed available.",
+      "evaluation_cost": 0.002404
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all top-ranked nodes in the retrieval contexts are irrelevant; for example, the first node mentions 'BC Hair Salon' with a rating of 4.7 but it is not part of the expected output, indicating irrelevant information is ranked highest. Similarly, the second node has a rating below the threshold, and the third node, despite a high rating, is also not included in the expected results. This misranking of irrelevant nodes above any relevant ones results in the lowest possible contextual precision score.",
+      "evaluation_cost": 0.0014192
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output are supported by any nodes in the retrieval context; no information about the listed hair salons, their addresses, ratings, or the snapshot-supported results is present in the retrieval context.",
+      "evaluation_cost": 0.0010488000000000001
+    }
+  },
+  "trace_sha256": "c238317bf0ad13285e1ed17a4075f8ad6723c02d00fe70a7ad56f8fc2139208e",
+  "elapsed_seconds": 27.36395860799996,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "hair salon/6689db4b24b447e351734e88",
+    "hair salon/6689db4b24b447e351734e92",
+    "hair salon/6689db4b24b447e351734ed3"
+  ],
+  "usage": {
+    "prompt_tokens": 2016,
+    "completion_tokens": 1308,
+    "reasoning_tokens": 1087
+  }
+}

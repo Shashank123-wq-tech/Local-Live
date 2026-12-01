@@ -1,0 +1,53 @@
+{
+  "id": "G21",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.25,
+    "candidate_recall": 0.25,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.25
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8333333333333334,
+      "reason": "The score is 0.83 because the response provides relevant information about golf venues near the specified location, fulfilling the main request. However, it includes data source details that do not directly address the request for golf venues, which prevents a higher score.",
+      "evaluation_cost": 0.0012192000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0024868
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts correctly provides a relevant golf venue matching the expected output, while the subsequent nodes are irrelevant as they mention venues not listed or likely outside the specified radius. The relevant node is ranked highest, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012412
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.3333333333333333,
+      "reason": "The score is 0.33 because only the third golf venue in sentence 1 is supported by node 1 in the retrieval context, while the first two venues and the disclaimer sentence lack corresponding information in any of the nodes, indicating limited alignment with the retrieval context.",
+      "evaluation_cost": 0.0010696000000000002
+    }
+  },
+  "trace_sha256": "52003db9c38f04d236f4a6e9e3f40cece71f442c64dfe3d373d31d66c80db987",
+  "elapsed_seconds": 16.181235994999952,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "golf club/6689dc4a24b447e35173cf2d",
+    "golf club/6689dc4a24b447e35173cf32",
+    "golf club/6689dc4a24b447e35173cf39"
+  ],
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 2210,
+    "reasoning_tokens": 1929
+  }
+}

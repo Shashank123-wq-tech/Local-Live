@@ -1,0 +1,52 @@
+{
+  "id": "G05",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.13043478260869565,
+    "candidate_recall": 0.13043478260869565,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13043478260869565
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8571428571428571,
+      "reason": "The score is 0.86 because the response correctly lists nearby car rental agencies with names, addresses, and distances as requested. However, it includes irrelevant data source information that does not pertain to the user's query, preventing a higher score.",
+      "evaluation_cost": 0.0010376
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0024396
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about car rental agencies are ranked higher than any irrelevant nodes, with the first three nodes each giving precise names and addresses matching the input requirements. There are no irrelevant nodes ranked above relevant ones, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0011756000000000002
+    },
+    "contextual_recall": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    }
+  },
+  "trace_sha256": "e538756f2d2d2a80d0f70662f2388e8d6e83ffae082d1741cde670e770c7c98d",
+  "elapsed_seconds": 22.860540549999996,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "car rental agency/6689db7524b447e351736bec",
+    "car rental agency/6689db7524b447e351736bbe",
+    "car rental agency/6689db7524b447e351736bfc"
+  ],
+  "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 1259,
+    "reasoning_tokens": 1072
+  }
+}

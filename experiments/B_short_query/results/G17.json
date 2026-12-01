@@ -1,0 +1,31 @@
+{
+  "id": "G17",
+  "status": "error",
+  "metrics": {},
+  "judge": {
+    "answer_relevancy": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "faithfulness": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "contextual_precision": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "contextual_recall": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    }
+  },
+  "trace_sha256": "5d7ed5d8704be7da72ad2ff890ae408b50d9cd41421a053fe8274b3abe289ac3",
+  "elapsed_seconds": 12.063105709999945,
+  "final_identity_status": "no_generation",
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "reasoning_tokens": 0
+  }
+}

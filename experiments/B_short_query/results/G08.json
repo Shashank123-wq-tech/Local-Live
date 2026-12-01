@@ -1,0 +1,51 @@
+{
+  "id": "G08",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 1.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because the response provides relevant information about tire shops near the specified location but includes data source details that do not help identify or locate tire shops, which reduces its overall relevancy.",
+      "evaluation_cost": 0.0009108
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0013152
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts provides the exact name and address of a tire shop matching the query, confirming its relevance. There are no irrelevant nodes ranked higher, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.000794
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because sentence 1 is well supported by node 1, which provides the exact service name and address, as well as the count of supported results. However, sentences about snapshot-supported results and business verification lack backing from the retrieval context, leading to a moderate recall score.",
+      "evaluation_cost": 0.0007560000000000002
+    }
+  },
+  "trace_sha256": "c39ac754ce3fe09f0cfb5e9a1f5ed2e433abb7edf4f02142720707b51b2ffe05",
+  "elapsed_seconds": 24.400907468000014,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "tire shop/6689db8324b447e3517374f2"
+  ],
+  "usage": {
+    "prompt_tokens": 1577,
+    "completion_tokens": 1217,
+    "reasoning_tokens": 1087
+  }
+}

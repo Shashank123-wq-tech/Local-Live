@@ -1,0 +1,53 @@
+{
+  "id": "G01",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.041666666666666664,
+    "candidate_recall": 0.041666666666666664,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 0.041666666666666664
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8333333333333334,
+      "reason": "The score is 0.83 because the response mostly addresses the request by listing dog parks with relevant details, but it includes data source information that is meta and unrelated to the user's specific query, preventing a higher score.",
+      "evaluation_cost": 0.0010904
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0022520000000000005
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in the retrieval contexts correctly ranks a relevant dog park with precise name, address, and distance information, as indicated by the reason stating it matches the expected output closely. The subsequent nodes are irrelevant since they pertain to excluded entries like 'Breadalbane Park / Breadalbane Dog Park' due to unresolved identity conflicts, and these irrelevant nodes are appropriately ranked lower (second and third nodes), ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0013132
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because only the first sentence about Grange Park Dog Off Leash Area is supported by node 1 in the retrieval context, while sentences 2 and 3 about Allan Gardens Dog Park and St. Andrew's Playground Dog Park, as well as the note about snapshot-supported results, have no corresponding information in any retrieval context node.",
+      "evaluation_cost": 0.0010976
+    }
+  },
+  "trace_sha256": "0758543c54edba3dffe8a759117b83c73a0f41392e86ed0c91ad8a921dff180c",
+  "elapsed_seconds": 20.01781877899998,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dog park/6689dbf624b447e35173aa5a",
+    "dog park/6689dbf624b447e35173aa88",
+    "dog park/6689dbf624b447e35173aa89"
+  ],
+  "usage": {
+    "prompt_tokens": 2036,
+    "completion_tokens": 1278,
+    "reasoning_tokens": 1046
+  }
+}

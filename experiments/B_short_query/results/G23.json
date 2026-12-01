@@ -1,0 +1,53 @@
+{
+  "id": "G23",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 1.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8333333333333334,
+      "reason": "The score is 0.83 because the response correctly lists pharmacies with names, addresses, and distances as requested, but it includes irrelevant data source information that does not address the user's specific query. Removing this extraneous detail would improve focus and increase the score.",
+      "evaluation_cost": 0.0012672
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.6,
+      "reason": "The score is 0.60 because the actual output incorrectly states that Shoppers Drug Mart is the only pharmacy open at 11:00 a.m. on Monday, while the contradictions show that Bloom Pharmacy is also open at that time, contradicting the exclusivity claim.",
+      "evaluation_cost": 0.0026052000000000002
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because the first node in retrieval contexts is irrelevant due to 'Monday (Labour Day), Closed, Holiday hours' indicating no regular Monday 11:00 opening, yet it is ranked first. The second node, which explicitly confirms Monday 11:00 opening with 'Monday, 10 a.m. to 5 p.m.', is ranked second, showing some correct prioritization. The third node is irrelevant due to holiday labeling and uncertain hours and is ranked last, which is appropriate. Thus, relevant nodes are not consistently ranked higher than irrelevant ones, limiting the score to 0.50.",
+      "evaluation_cost": 0.001332
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because sentences 1 and 3 in the expected output are well supported by node 2 in the retrieval context, which provides matching details about Shoppers Drug Mart and the number of supported results. However, sentence 2 about 'snapshot-supported results' and 'not current business verification' is not found in any node, lowering the overall recall.",
+      "evaluation_cost": 0.0009364
+    }
+  },
+  "trace_sha256": "538ba6b4b86cd6889fcde2f75da035db835ed6396128272af8a8ecdc2679843d",
+  "elapsed_seconds": 26.78932442600012,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "pharmacy/6689db7824b447e351736dc9",
+    "pharmacy/6689db7824b447e351736df2",
+    "pharmacy/6689db7824b447e351736d82"
+  ],
+  "usage": {
+    "prompt_tokens": 1984,
+    "completion_tokens": 2017,
+    "reasoning_tokens": 1769
+  }
+}

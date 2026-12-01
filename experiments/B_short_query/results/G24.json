@@ -1,0 +1,53 @@
+{
+  "id": "G24",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.015873015873015872,
+    "candidate_recall": 0.015873015873015872,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 0.015873015873015872
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response fully addresses the input requirements without any irrelevant information. It correctly lists qualifying coffee venues and bakeries with the requested details, adhering strictly to the constraints provided.",
+      "evaluation_cost": 0.0010352000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0020336
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts, which is relevant, is ranked highest and provides the necessary details about 'Pilot Coffee Roasters' with a qualifying rating of 4.4. The subsequent nodes, which are irrelevant due to ratings below 4.2, are correctly ranked lower, ensuring perfect contextual precision.",
+      "evaluation_cost": 0.0012628000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.2,
+      "reason": "The score is 0.20 because only sentence 1 about Pilot Coffee Roasters is supported by node 1 in the retrieval context, while sentences 2 to 5 lack any corresponding information in the nodes, resulting in low overall contextual recall.",
+      "evaluation_cost": 0.0011812000000000003
+    }
+  },
+  "trace_sha256": "e66758388d96a205fb762785a61e9408a3db9a49a0b4f1087d58e0fb723ebb5f",
+  "elapsed_seconds": 29.598498862000042,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359f3",
+    "coffee shop/6689db5b24b447e351735989",
+    "coffee shop/6689db5b24b447e3517359b3"
+  ],
+  "usage": {
+    "prompt_tokens": 2032,
+    "completion_tokens": 2564,
+    "reasoning_tokens": 2350
+  }
+}

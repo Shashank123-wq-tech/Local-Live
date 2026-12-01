@@ -1,0 +1,53 @@
+{
+  "id": "G19",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.17647058823529413,
+    "candidate_recall": 0.17647058823529413,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.17647058823529413
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because while the output includes some relevant information about optometrists, it also contains irrelevant statements about the data source that do not address the specific request for optometrist listings or distances. This reduces the overall relevancy of the response.",
+      "evaluation_cost": 0.0008324000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because the actual output incorrectly claims there are no optometrists within 3 km, while the retrieval context clearly lists multiple optometrists in Toronto within that distance, showing a significant contradiction.",
+      "evaluation_cost": 0.0021764
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that provide relevant information about optometrists near the specified location are ranked higher than any irrelevant nodes, with the first node clearly identifying 'Dr Leo Pasquale - Optometrist' at the correct address, followed by nodes listing 'Sight Care Optometry Office and Optical' and 'Infinite Vision Eyewear' at matching addresses. There are no irrelevant nodes ranked above relevant ones, resulting in perfect contextual precision.",
+      "evaluation_cost": 0.0012572000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 in the expected output are well supported by nodes 1 to 3 in the retrieval context, which provide matching business names and addresses. However, the final sentence about the results being snapshot-supported and not current business verification is not found in any node, reducing the overall recall completeness.",
+      "evaluation_cost": 0.0010656
+    }
+  },
+  "trace_sha256": "d125e4d1531cbe7d48357871bcb5110cb1369c2339d0ade3e1063998bcc0628f",
+  "elapsed_seconds": 13.711397325999997,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "optometrist/6689db6124b447e351735df9",
+    "optometrist/6689db6124b447e351735e0b",
+    "optometrist/6689db6124b447e351735e05"
+  ],
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 1371,
+    "reasoning_tokens": 1261
+  }
+}

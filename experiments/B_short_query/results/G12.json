@@ -1,0 +1,52 @@
+{
+  "id": "G12",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 0,
+    "rr_at_3": 0.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because the output includes irrelevant information about the data source that does not address the user's request for furniture stores, their ratings, and distances. However, it partially meets the criteria by attempting to provide relevant store details, which justifies the moderate score.",
+      "evaluation_cost": 0.000874
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0018620000000000002
+    },
+    "contextual_precision": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output about furniture stores or snapshot-supported results are supported by any of the nodes in the retrieval context, which only describe gas stations and contain no relevant information.",
+      "evaluation_cost": 0.0010232000000000002
+    }
+  },
+  "trace_sha256": "66cc3296390070a5b875c392dc253da5e3b19089b0122e058fcbb5ef57044e9b",
+  "elapsed_seconds": 21.00416287500002,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gas stations/6689db9124b447e351737c63",
+    "gas stations/6689db9124b447e351737c6f",
+    "gas stations/6689db9124b447e351737c6d"
+  ],
+  "usage": {
+    "prompt_tokens": 1921,
+    "completion_tokens": 916,
+    "reasoning_tokens": 745
+  }
+}

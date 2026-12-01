@@ -1,0 +1,53 @@
+{
+  "id": "G22",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8181818181818182,
+      "reason": "The score is 0.82 because the response mostly addresses the input requirements by listing qualifying coffee venues with relevant details. However, it includes suggestions to check other nearby coffee shops and look beyond the 3 km radius, which are irrelevant and contradict the input constraints, preventing a higher score.",
+      "evaluation_cost": 0.0014176000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete faithfulness.",
+      "evaluation_cost": 0.0024072000000000004
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked higher despite being irrelevant: the first node lacks required outdoor seating evidence, the second node has a rating below the threshold, and the third node likely exceeds the distance limit and lacks outdoor seating evidence. Therefore, irrelevant nodes are ranked above any relevant ones, resulting in the lowest possible score.",
+      "evaluation_cost": 0.0012756000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output about the coffee venues or the note on snapshot-supported results are supported by any node in the retrieval context, indicating no relevant information was found to attribute to these details.",
+      "evaluation_cost": 0.0009996
+    }
+  },
+  "trace_sha256": "c81cb50160c5005321b4d955aeef4748d7a350ca68277b018271ab69acdabe56",
+  "elapsed_seconds": 26.62233767099997,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359b4",
+    "coffee shop/6689db5b24b447e351735a24",
+    "coffee shop/6689db5b24b447e3517359af"
+  ],
+  "usage": {
+    "prompt_tokens": 2007,
+    "completion_tokens": 2558,
+    "reasoning_tokens": 2262
+  }
+}

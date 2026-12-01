@@ -1,0 +1,53 @@
+{
+  "id": "G20",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.057692307692307696,
+    "candidate_recall": 0.057692307692307696,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.057692307692307696
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.9333333333333333,
+      "reason": "The score is 0.93 because the response effectively addresses the input by listing massage therapists with the required ratings and distances. However, it includes an irrelevant statement about the data source, which was not requested and does not contribute to fulfilling the criteria or output format, preventing a higher score.",
+      "evaluation_cost": 0.0016304000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0025912
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked at the top despite being irrelevant, as they mention massage therapists with high ratings and Toronto addresses but are not included in the expected output. This misranking of irrelevant nodes above any relevant ones leads to the lowest possible score.",
+      "evaluation_cost": 0.0012076
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output, including the listings of BC Wellness Massage Therapy, Bisa Dobson Massage Therapy, Garden District Massage Therapy, and the disclaimer about snapshot-supported results, are supported by any of the nodes in the retrieval context.",
+      "evaluation_cost": 0.0011028000000000001
+    }
+  },
+  "trace_sha256": "6976d99c644a031557b92a96a2e545eec720c48d06c788d5c89e392543251ee4",
+  "elapsed_seconds": 17.31256062400007,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "massage therapist/6689db6224b447e351735e5e",
+    "massage therapist/6689db6224b447e351735edc",
+    "massage therapist/6689db6224b447e351735ea0"
+  ],
+  "usage": {
+    "prompt_tokens": 1991,
+    "completion_tokens": 1933,
+    "reasoning_tokens": 1583
+  }
+}

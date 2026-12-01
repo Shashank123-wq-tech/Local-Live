@@ -1,0 +1,53 @@
+{
+  "id": "G03",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.3333333333333333,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because while the response includes relevant information about moving services, it also contains irrelevant statements about the data source that do not address the user's request. This reduces the overall relevancy, preventing a higher score.",
+      "evaluation_cost": 0.0008152000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0017752
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all top-ranked nodes in the retrieval contexts are irrelevant, as they describe bus companies rather than moving services. For example, the first node is about 'Rider Express Toronto', which is unrelated to moving services, and similarly, the second and third nodes also pertain to bus companies. Since no relevant nodes appear higher than irrelevant ones, the score cannot be higher.",
+      "evaluation_cost": 0.0011424
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output about moving services and their addresses are supported by any of the nodes in the retrieval context, which only mention bus companies. Additionally, the note about snapshot-supported results is not found in any retrieval context node.",
+      "evaluation_cost": 0.0008528000000000001
+    }
+  },
+  "trace_sha256": "4aee6a13d12665a604a3c54fc3c0de2241afe1377c1e28e16439894914746ef4",
+  "elapsed_seconds": 14.759425933999978,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "bus company/6689dc1924b447e35173baa4",
+    "bus company/6689dc1924b447e35173ba86",
+    "bus company/6689dc1924b447e35173ba96"
+  ],
+  "usage": {
+    "prompt_tokens": 1939,
+    "completion_tokens": 1458,
+    "reasoning_tokens": 1345
+  }
+}

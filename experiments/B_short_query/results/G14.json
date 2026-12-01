@@ -1,0 +1,52 @@
+{
+  "id": "G14",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.3333333333333333,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8888888888888888,
+      "reason": "The score is 0.89 because the response mostly addresses the query by listing martial arts schools with the required ratings and distances. However, it includes irrelevant data source information that does not pertain to the search results or criteria relevance, preventing a higher score.",
+      "evaluation_cost": 0.0013556000000000002
+    },
+    "faithfulness": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are about golf driving ranges, which are irrelevant to the input's request for martial arts schools. These irrelevant nodes appear in the top ranks (nodes 1 to 3), pushing any potentially relevant information lower or absent, resulting in no relevant nodes being ranked higher.",
+      "evaluation_cost": 0.0012336
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the sentences in the expected output about martial arts schools or their ratings are supported by any of the nodes in the retrieval context, which exclusively contain information about golf driving ranges.",
+      "evaluation_cost": 0.000982
+    }
+  },
+  "trace_sha256": "655f6de5e516c8293309dafccd94058d613e7cc917e4b1ba813f0595a7d70af4",
+  "elapsed_seconds": 24.680297024999845,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "golf driving range/6689dc2524b447e35173bf9e",
+    "golf driving range/6689dc2524b447e35173bf98",
+    "golf driving range/6689dc2524b447e35173bf96"
+  ],
+  "usage": {
+    "prompt_tokens": 1979,
+    "completion_tokens": 1115,
+    "reasoning_tokens": 852
+  }
+}

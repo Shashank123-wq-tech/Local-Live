@@ -1,0 +1,53 @@
+{
+  "id": "G09",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 1.0,
+    "initial_recall_at_k": 0.075,
+    "candidate_recall": 0.075,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.075
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8571428571428571,
+      "reason": "The score is 0.86 because the response correctly lists gift shops with names, addresses, and distances as requested, but it includes irrelevant data source information that does not pertain to the user's query, preventing a higher score.",
+      "evaluation_cost": 0.0010800000000000002
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating perfect alignment and faithfulness.",
+      "evaluation_cost": 0.0021612000000000003
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because all nodes in the retrieval contexts that are relevant to the input are ranked higher than any irrelevant nodes, with the first node providing the closest gift shop at 0.301 km, the second node the next closest at 0.512 km, and the third node the third closest at 0.599 km. There are no irrelevant nodes ranked above relevant ones, resulting in perfect contextual precision.",
+      "evaluation_cost": 0.0012712
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because sentences 1 to 3 in the expected output are well-supported by nodes 1 to 3 in the retrieval context, which provide matching service names and addresses. However, the final sentence about the results being snapshot-supported and not current business verification is not found in any node, leading to a slight deduction in the score.",
+      "evaluation_cost": 0.0010728
+    }
+  },
+  "trace_sha256": "2ad111b25c7b1bf42c79147b8d66fa1f001e784aa5538287f1327988c986e7ee",
+  "elapsed_seconds": 37.507312224999964,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gift shop/6689db9f24b447e351738375",
+    "gift shop/6689db9f24b447e3517383cf",
+    "gift shop/6689db9f24b447e35173839d"
+  ],
+  "usage": {
+    "prompt_tokens": 1929,
+    "completion_tokens": 3481,
+    "reasoning_tokens": 3360
+  }
+}

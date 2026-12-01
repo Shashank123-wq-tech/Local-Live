@@ -1,0 +1,53 @@
+{
+  "id": "G25",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.5,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.0,
+    "final_precision_at_k": 0.0,
+    "final_recall_at_k": 0.0
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because the response includes relevant venue information but also contains data source details that do not address the specific request for venue listings. This irrelevant information lowers the score, but the inclusion of correct venue details justifies the moderate rating.",
+      "evaluation_cost": 0.0008164000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 0.6666666666666666,
+      "reason": "The score is 0.67 because the actual output contradicts the retrieval context by implying no dining venues were found within a 3 km radius, whereas the context clearly lists three vegetarian restaurants in that area.",
+      "evaluation_cost": 0.0019772
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked at the top despite being irrelevant, as they describe vegetarian restaurants outside the specified coffee and dining categories. This misranking of irrelevant nodes above any relevant ones results in the lowest possible contextual precision score.",
+      "evaluation_cost": 0.0013264000000000001
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the expected output sentences about coffee or dining venues, their addresses, distances, ratings, or the note on snapshot-supported results are supported by any information in the nodes in retrieval context.",
+      "evaluation_cost": 0.0010840000000000001
+    }
+  },
+  "trace_sha256": "9bc713458366c510e94ce088a62dfeac27532a2217220bd5a836107be5547e12",
+  "elapsed_seconds": 28.879512587999898,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "vegetarian restaurant/6689dc0c24b447e35173b4f5",
+    "vegetarian restaurant/6689dc0c24b447e35173b503",
+    "vegetarian restaurant/6689dc0c24b447e35173b514"
+  ],
+  "usage": {
+    "prompt_tokens": 2047,
+    "completion_tokens": 1609,
+    "reasoning_tokens": 1423
+  }
+}

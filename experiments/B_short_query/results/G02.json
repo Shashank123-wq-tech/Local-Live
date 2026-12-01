@@ -1,0 +1,52 @@
+{
+  "id": "G02",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.5,
+    "candidate_recall": 0.5,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.5
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8571428571428571,
+      "reason": "The score is 0.86 because the response correctly lists shawarma restaurants with required details and sorting, but includes irrelevant data source information that does not address the user's request, preventing a higher score.",
+      "evaluation_cost": 0.0010484000000000001
+    },
+    "faithfulness": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because the first node in retrieval contexts, which is relevant, is ranked highest, while the irrelevant nodes are ranked lower. The second node, although describing a similar restaurant, is not part of the expected output and is ranked after the relevant node. The third node has a rating below the threshold and is also ranked lower. This clear separation of relevant and irrelevant nodes justifies the perfect score.",
+      "evaluation_cost": 0.0014192000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because only the third sentence about Osmow's Shawarma is supported by node 1 in the retrieval context, while the first two sentences about Majestic Shawarma and Mr Zagros, as well as the disclaimer sentence, have no corresponding information in any retrieval context nodes.",
+      "evaluation_cost": 0.001082
+    }
+  },
+  "trace_sha256": "fbbbf07d6b316ed840bfaca107c809df99781fb9974b7188bf7cd224a602af3a",
+  "elapsed_seconds": 19.16075390000003,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "shawarma restaurant/6689dbc624b447e3517394fd",
+    "shawarma restaurant/6689dbc624b447e3517394e8",
+    "shawarma restaurant/6689dbc624b447e3517394dd"
+  ],
+  "usage": {
+    "prompt_tokens": 2013,
+    "completion_tokens": 1345,
+    "reasoning_tokens": 1119
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "G16",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 0.06666666666666667,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 0.06666666666666667
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.75,
+      "reason": "The score is 0.75 because the response correctly addresses the query by listing Indian restaurants with the required ratings and distances. However, it includes irrelevant meta-information about the data source, which does not aid in identifying or ranking the restaurants, preventing a higher score.",
+      "evaluation_cost": 0.0009128000000000001
+    },
+    "faithfulness": {
+      "status": "judge_error",
+      "score": null,
+      "error_type": "APIConnectionError"
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0,
+      "reason": "The score is 0.00 because all nodes in the retrieval contexts are ranked higher despite being irrelevant or not meeting the criteria; for example, the first node mentions 'Indian Biriyani House' with a rating of 3.1, which is below the required 4.2, and the second node mentions 'Chaska Indian Street Food' with a qualifying rating of 4.5 but is not used in the final output. This misranking of irrelevant nodes above relevant ones results in the lowest possible score.",
+      "evaluation_cost": 0.0013032000000000002
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.0,
+      "reason": "The score is 0.00 because none of the expected output's restaurant names or addresses match any nodes in the retrieval context, and there is no information about snapshot-supported results or stored-rating provenance in the nodes.",
+      "evaluation_cost": 0.0010432
+    }
+  },
+  "trace_sha256": "152d2e10ca63d0acc02678c5c2531d4de6c8d29b1b1b0247c5ce2264971d06b0",
+  "elapsed_seconds": 45.39589181700012,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "indian restaurant/6689db5924b447e35173588e",
+    "indian restaurant/6689db5924b447e35173588c",
+    "indian restaurant/6689db5924b447e351735890"
+  ],
+  "usage": {
+    "prompt_tokens": 2019,
+    "completion_tokens": 1219,
+    "reasoning_tokens": 1045
+  }
+}

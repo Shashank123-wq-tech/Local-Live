@@ -1,0 +1,45 @@
+{
+  "id": "G07",
+  "status": "empty_answer",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.6666666666666666,
+    "initial_recall_at_k": 0.16666666666666666,
+    "candidate_recall": 0.16666666666666666,
+    "final_precision_at_k": 0.6666666666666666,
+    "final_recall_at_k": 0.16666666666666666
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "faithfulness": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "contextual_precision": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    },
+    "contextual_recall": {
+      "status": "not_scored_workflow_incomplete",
+      "score": null
+    }
+  },
+  "trace_sha256": "4175decdb3f08ce6abe48b1eddfb44968c36a42426fb79e6f855af33e40fc81d",
+  "elapsed_seconds": 20.051972530999933,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "chinese restaurant/6689db9524b447e351737e75",
+    "chinese restaurant/6689db9524b447e351737ea8",
+    "chinese restaurant/6689db9524b447e351737e85"
+  ],
+  "usage": {
+    "prompt_tokens": 1886,
+    "completion_tokens": 2615,
+    "reasoning_tokens": 2485
+  }
+}

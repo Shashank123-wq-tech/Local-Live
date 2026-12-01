@@ -1,0 +1,53 @@
+{
+  "id": "G15",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.3333333333333333,
+    "initial_recall_at_k": 0.06666666666666667,
+    "candidate_recall": 0.06666666666666667,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 0.06666666666666667
+  },
+  "judge": {
+    "answer_relevancy": {
+      "status": "ok",
+      "score": 0.8571428571428571,
+      "reason": "The score is 0.86 because the response correctly identifies bakeries near the specified location and includes relevant details like names, addresses, and distances. However, it cannot be higher since the data source information provided does not confirm the required Saturday 09:00 hours, which is a key criterion in the input.",
+      "evaluation_cost": 0.0012904000000000001
+    },
+    "faithfulness": {
+      "status": "ok",
+      "score": 1.0,
+      "reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context, indicating complete alignment and faithfulness.",
+      "evaluation_cost": 0.0022628000000000006
+    },
+    "contextual_precision": {
+      "status": "ok",
+      "score": 0.5,
+      "reason": "The score is 0.50 because the first node in retrieval contexts is irrelevant, as it mentions a bakery opening at 10 a.m. on Saturday, which does not meet the 09:00 requirement, yet it is ranked higher than the second node, which is relevant and explicitly confirms Saturday at 09:00. The third node is correctly ranked lower due to its 11 a.m. opening time. This mix of rankings lowers the score, but the relevant node is still placed above one irrelevant node, justifying the current score.",
+      "evaluation_cost": 0.001288
+    },
+    "contextual_recall": {
+      "status": "ok",
+      "score": 0.25,
+      "reason": "The score is 0.25 because only the first bakery's details in sentence 1 are supported by node 2 in the retrieval context, while the other bakeries and the disclaimer sentence in sentences 2, 3, and 4 have no corresponding information in any retrieval node.",
+      "evaluation_cost": 0.0010580000000000001
+    }
+  },
+  "trace_sha256": "1f208fd77880ae8f2499e90dc1411768ed9d75bb4e2554b3e671f7426a96c458",
+  "elapsed_seconds": 26.074443440999858,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "bakery/6689db4a24b447e351734e4d",
+    "bakery/6689db4a24b447e351734dbc",
+    "bakery/6689db4a24b447e351734e56"
+  ],
+  "usage": {
+    "prompt_tokens": 2034,
+    "completion_tokens": 1489,
+    "reasoning_tokens": 1303
+  }
+}
