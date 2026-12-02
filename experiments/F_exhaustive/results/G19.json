@@ -1,0 +1,28 @@
+{
+  "id": "G19",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.17647058823529413
+  },
+  "judge": {},
+  "trace_sha256": "9783121a22cc2cc0c9c7c024c1f1258f508da702fef3c7bd1d3f63744758a8a5",
+  "elapsed_seconds": 60.95379095200019,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "optometrist/6689db6124b447e351735df9",
+    "optometrist/6689db6124b447e351735e0b",
+    "optometrist/6689db6124b447e351735e05"
+  ],
+  "usage": {
+    "prompt_tokens": 4605,
+    "completion_tokens": 1210,
+    "reasoning_tokens": 943
+  }
+}

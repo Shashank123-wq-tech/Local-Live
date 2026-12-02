@@ -1,0 +1,28 @@
+{
+  "id": "G12",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.10714285714285714
+  },
+  "judge": {},
+  "trace_sha256": "bb46dd09014c18051d698d538bec093df45434da32259845eb79920583dcbcba",
+  "elapsed_seconds": 40.058937474000004,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "furniture store/6689db5624b447e351735626",
+    "furniture store/6689db5624b447e351735719",
+    "furniture store/6689db5624b447e351735704"
+  ],
+  "usage": {
+    "prompt_tokens": 4861,
+    "completion_tokens": 1834,
+    "reasoning_tokens": 1498
+  }
+}

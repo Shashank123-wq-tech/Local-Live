@@ -1,0 +1,28 @@
+{
+  "id": "G14",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.07142857142857142
+  },
+  "judge": {},
+  "trace_sha256": "42fe8a19b772e842195d8ffd0409dae566fad093b6097aa029437e309ce6ef72",
+  "elapsed_seconds": 94.507556368,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "martial arts school/6689db5124b447e351735303",
+    "martial arts school/6689db5124b447e351735359",
+    "martial arts school/6689db5124b447e351735363"
+  ],
+  "usage": {
+    "prompt_tokens": 5101,
+    "completion_tokens": 1094,
+    "reasoning_tokens": 718
+  }
+}

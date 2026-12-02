@@ -1,0 +1,28 @@
+{
+  "id": "G06",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13636363636363635
+  },
+  "judge": {},
+  "trace_sha256": "a85face4563b1f4107dbcb835fa5d3a2b63e9d4dbfdffdc1fa3f399e33691f74",
+  "elapsed_seconds": 36.69839773600006,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "library/6689dbbe24b447e35173919f",
+    "library/6689dbbe24b447e3517391cb",
+    "library/6689dbbe24b447e351739192"
+  ],
+  "usage": {
+    "prompt_tokens": 4663,
+    "completion_tokens": 1174,
+    "reasoning_tokens": 910
+  }
+}

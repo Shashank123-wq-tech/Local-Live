@@ -1,0 +1,28 @@
+{
+  "id": "G04",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.42857142857142855
+  },
+  "judge": {},
+  "trace_sha256": "e059117b251a87de0eb7223ebae8474df0130dff30c08e81ebe26cead55d268c",
+  "elapsed_seconds": 50.696077007999975,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gym/6689db6f24b447e3517367a1",
+    "gym/6689db6f24b447e3517367d4",
+    "gym/6689db6f24b447e351736795"
+  ],
+  "usage": {
+    "prompt_tokens": 4509,
+    "completion_tokens": 1360,
+    "reasoning_tokens": 1018
+  }
+}

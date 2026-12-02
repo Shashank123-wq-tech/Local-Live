@@ -1,0 +1,3 @@
+# Use a separate venv from the backend LangChain 0.3 stack.
+deepeval==4.3.5
+python-dotenv>=1.0.1,<2

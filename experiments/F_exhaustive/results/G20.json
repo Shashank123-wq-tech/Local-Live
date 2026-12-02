@@ -1,0 +1,28 @@
+{
+  "id": "G20",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.057692307692307696
+  },
+  "judge": {},
+  "trace_sha256": "b38488cc43f1e213f128742c152342c1b638b9d17f18eb899dced438cea204c1",
+  "elapsed_seconds": 86.58179668999992,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "massage therapist/6689db6224b447e351735eb6",
+    "massage therapist/6689db6224b447e351735ecc",
+    "massage therapist/6689db6224b447e351735eb8"
+  ],
+  "usage": {
+    "prompt_tokens": 5226,
+    "completion_tokens": 1662,
+    "reasoning_tokens": 1340
+  }
+}

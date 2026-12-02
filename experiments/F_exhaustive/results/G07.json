@@ -1,0 +1,28 @@
+{
+  "id": "G07",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.25
+  },
+  "judge": {},
+  "trace_sha256": "eaf996186bd1546abfbdbb77b0114a432c8291e7c123926d26b77c964ca0c49f",
+  "elapsed_seconds": 35.75690195300001,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "chinese restaurant/6689db9524b447e351737ec6",
+    "chinese restaurant/6689db9524b447e351737edb",
+    "chinese noodle restaurant/6689dc5424b447e35173d2c9"
+  ],
+  "usage": {
+    "prompt_tokens": 4651,
+    "completion_tokens": 1001,
+    "reasoning_tokens": 599
+  }
+}

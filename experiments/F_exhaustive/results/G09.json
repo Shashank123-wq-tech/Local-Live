@@ -1,0 +1,28 @@
+{
+  "id": "G09",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.075
+  },
+  "judge": {},
+  "trace_sha256": "752626f470a844bc427cf7978b6e81563ef75448d5d47e5e261895002a5ad393",
+  "elapsed_seconds": 32.4954330060001,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "gift shop/6689db9f24b447e351738375",
+    "gift shop/6689db9f24b447e3517383cf",
+    "gift shop/6689db9f24b447e35173839d"
+  ],
+  "usage": {
+    "prompt_tokens": 5040,
+    "completion_tokens": 1166,
+    "reasoning_tokens": 951
+  }
+}

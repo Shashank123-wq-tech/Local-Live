@@ -1,0 +1,8 @@
+{
+  "reference_sha256": "80a5aac827b69418faf9c79d0e658bedfe5a4e1cfa64555b10835ca855058e73",
+  "judge_model": null,
+  "answer_stage": "final",
+  "deepeval_version": null,
+  "scorer_sha256": "1bafb1d0598ef215e0204423c10d9fd5ca63b79cf0d5e02db966a8386fa74486",
+  "k": 3
+}

@@ -1,0 +1,5 @@
+{
+  "variant": "F_exhaustive",
+  "structured": true,
+  "exhaustive": true
+}

@@ -1,0 +1,26 @@
+{
+  "id": "G08",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {},
+  "trace_sha256": "9d7f3165fbadb934a47440e57d72eae66d45d892c983c6a2368a0bf40627687b",
+  "elapsed_seconds": 34.57483750999995,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "tire shop/6689db8324b447e3517374f2"
+  ],
+  "usage": {
+    "prompt_tokens": 3854,
+    "completion_tokens": 1195,
+    "reasoning_tokens": 1069
+  }
+}

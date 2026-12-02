@@ -1,0 +1,29 @@
+{
+  "id": "G25",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.75
+  },
+  "judge": {},
+  "trace_sha256": "8defda353108370c8740bd904cf81012e393e22e8cb2c9728dd1bf49359df580",
+  "elapsed_seconds": 89.21715459899997,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e35173593f",
+    "cafe/6689db8824b447e3517377df",
+    "chinese restaurant/6689db9524b447e351737edc",
+    "indian restaurant/6689db5924b447e351735885"
+  ],
+  "usage": {
+    "prompt_tokens": 7142,
+    "completion_tokens": 2003,
+    "reasoning_tokens": 1652
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "G24",
+  "status": "error",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.047619047619047616
+  },
+  "judge": {},
+  "trace_sha256": "c225a8e988371c04cb2a4da7533768ee67417b9ff5bad409ab2540c3847234cf",
+  "elapsed_seconds": 71.0817614340001,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359f3",
+    "coffee shop/6689db5b24b447e351735a02",
+    "bakery/6689db4a24b447e351734df5",
+    "bakery/6689db4a24b447e351734e60"
+  ],
+  "usage": {
+    "prompt_tokens": 847,
+    "completion_tokens": 933,
+    "reasoning_tokens": 787
+  }
+}

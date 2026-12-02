@@ -1,0 +1,28 @@
+{
+  "id": "G13",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 0.9782608695652174,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.06521739130434782
+  },
+  "judge": {},
+  "trace_sha256": "62e16ae8d9fc22d817e20703e9888c2d1acac3dc4ffc874960ea56ef80d28288",
+  "elapsed_seconds": 65.919973175,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dance school/6689db5324b447e35173541b",
+    "dance school/6689db5324b447e351735426",
+    "dance school/6689db5324b447e3517354a2"
+  ],
+  "usage": {
+    "prompt_tokens": 4986,
+    "completion_tokens": 890,
+    "reasoning_tokens": 575
+  }
+}

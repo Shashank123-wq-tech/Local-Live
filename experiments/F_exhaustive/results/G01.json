@@ -1,0 +1,28 @@
+{
+  "id": "G01",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.125
+  },
+  "judge": {},
+  "trace_sha256": "3eb965fcf975f75b8d39b4bb07284dece5a615778db29de17a0e6a5fb2b6695b",
+  "elapsed_seconds": 44.72457462,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dog park/6689dbf624b447e35173aa5a",
+    "dog park/6689dbf624b447e35173aa71",
+    "dog park/6689dbf624b447e35173aa64"
+  ],
+  "usage": {
+    "prompt_tokens": 4767,
+    "completion_tokens": 1185,
+    "reasoning_tokens": 877
+  }
+}

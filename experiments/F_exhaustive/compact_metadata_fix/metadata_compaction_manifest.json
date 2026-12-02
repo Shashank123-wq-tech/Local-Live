@@ -1,0 +1,10 @@
+{
+  "experiment": "F_exhaustive_compact_metadata",
+  "parent": "/work/lab/F_exhaustive",
+  "created_utc": "2026-12-02T09:15:53.049187+00:00",
+  "change": "Compact generator search metadata; preserve full trace audit.",
+  "retrieval_changed": false,
+  "selected_evidence_changed": false,
+  "parent_hook_sha256": "c38b1005869029e626903ed2d30e14fcde24eab46c701abe9299677fe97786ae",
+  "modified_hook_sha256": "bf0e6dc99443c0bcbef08b47236406a69276e7f3a35d9e2fd551a5859a4193d3"
+}

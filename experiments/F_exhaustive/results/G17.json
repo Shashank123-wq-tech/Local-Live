@@ -1,0 +1,28 @@
+{
+  "id": "G17",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.13636363636363635
+  },
+  "judge": {},
+  "trace_sha256": "09aec1a3a7c00590e00a558c535b6e9aba2fd0aaaf147eab6376c32cac595bb0",
+  "elapsed_seconds": 68.66299529000003,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "dentist/6689db5f24b447e351735c56",
+    "dentist/6689db5f24b447e351735cac",
+    "dentist/6689db5f24b447e351735d03"
+  ],
+  "usage": {
+    "prompt_tokens": 4685,
+    "completion_tokens": 1186,
+    "reasoning_tokens": 928
+  }
+}

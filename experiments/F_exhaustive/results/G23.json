@@ -1,0 +1,26 @@
+{
+  "id": "G23",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 0.3333333333333333,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {},
+  "trace_sha256": "9373c7c8b8793ed2f376894cb9c08d1cfded38b11c2e8d1875289348171cc2c1",
+  "elapsed_seconds": 81.80779278499995,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "pharmacy/6689db7824b447e351736df2"
+  ],
+  "usage": {
+    "prompt_tokens": 3898,
+    "completion_tokens": 1477,
+    "reasoning_tokens": 1246
+  }
+}

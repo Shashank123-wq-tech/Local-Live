@@ -1,0 +1,28 @@
+{
+  "id": "G02",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.75
+  },
+  "judge": {},
+  "trace_sha256": "6d3cc9a22d11876dc75684e3a08c123bf501237009c3927c2d90555f3d4b6da4",
+  "elapsed_seconds": 41.82776820999999,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "shawarma restaurant/6689dbc624b447e3517394b4",
+    "shawarma restaurant/6689dbc624b447e351739513",
+    "shawarma restaurant/6689dbc624b447e3517394fd"
+  ],
+  "usage": {
+    "prompt_tokens": 4447,
+    "completion_tokens": 1148,
+    "reasoning_tokens": 800
+  }
+}

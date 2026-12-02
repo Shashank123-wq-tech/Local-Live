@@ -1,0 +1,28 @@
+{
+  "id": "G11",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 0,
+    "hit_at_3": 1,
+    "rr_at_3": 0.5,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 0.1
+  },
+  "judge": {},
+  "trace_sha256": "ec15fdd4d7080beed60185aa62ba8d075ad6078548cfaa057b522ccf2366baac",
+  "elapsed_seconds": 31.404462232000014,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "yoga studio/6689dbb224b447e351738c58",
+    "yoga studio/6689dbb224b447e351738c5e",
+    "yoga studio/6689dbb224b447e351738c78"
+  ],
+  "usage": {
+    "prompt_tokens": 4987,
+    "completion_tokens": 1371,
+    "reasoning_tokens": 1134
+  }
+}

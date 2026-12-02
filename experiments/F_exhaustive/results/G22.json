@@ -1,0 +1,28 @@
+{
+  "id": "G22",
+  "status": "ok",
+  "metrics": {
+    "hit_at_1": 1,
+    "hit_at_3": 1,
+    "rr_at_3": 1.0,
+    "initial_precision_at_k": 0.0,
+    "initial_recall_at_k": 0.0,
+    "candidate_recall": 1.0,
+    "final_precision_at_k": 1.0,
+    "final_recall_at_k": 1.0
+  },
+  "judge": {},
+  "trace_sha256": "58ea7d54b8bbdf016fbcfa3e78c75da0cc8808bd60714eca912fb8b405029b95",
+  "elapsed_seconds": 59.40461756800005,
+  "final_identity_status": "resolved",
+  "final_evidence_ids": [
+    "coffee shop/6689db5b24b447e3517359d3",
+    "coffee shop/6689db5b24b447e35173596b",
+    "cafe/6689db8824b447e35173775c"
+  ],
+  "usage": {
+    "prompt_tokens": 4471,
+    "completion_tokens": 1278,
+    "reasoning_tokens": 982
+  }
+}
