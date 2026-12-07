@@ -462,5 +462,13 @@ versions, and snapshot hashes. Independently reviewed references should be
 released as a new benchmark version without overwriting the original
 experimental evidence.
 
+## Reference
+
+LocaleLive draws on the methodology and proposed architecture of:
+
+Elewah, A., Elgazzar, K., & Elnaffar, S. (2025). **Agentic Search Engine for Real-Time Internet of Things Data.** *Sensors, 25*(19), 5995. https://doi.org/10.3390/s25195995
+
+The experimental results reported in this repository are from LocaleLive’s own evaluations, not those of the referenced paper.
+
 ## Author
 SHASHANK - DIXIT 
