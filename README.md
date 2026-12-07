@@ -4,6 +4,7 @@
 > Find places across Toronto through natural language.
 
 **Live Demo**: [localelive.vercel](https://frontend-local-live.vercel.app/)  
+**Documentation**: [Documentation_local_live](https://drive.google.com/file/d/1SmB8mXG17MLj4SZw6bm3Qth__44GBIXc/view?usp=sharing)
 
 LocaleLive is an AI-powered local search application. Ask for a service in ordinary language, and the application interprets the request, searches place data, and returns relevant results with location context.
 
