@@ -464,7 +464,7 @@ experimental evidence.
 
 ## Reference
 
-LocaleLive draws on the methodology and proposed architecture of:
+LocaleLive draws on the Methodology:
 
 Elewah, A., Elgazzar, K., & Elnaffar, S. (2025). **Agentic Search Engine for Real-Time Internet of Things Data.** *Sensors, 25*(19), 5995. https://doi.org/10.3390/s25195995
 
