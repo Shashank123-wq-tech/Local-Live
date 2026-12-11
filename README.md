@@ -37,39 +37,49 @@ The following design connects the application interface, agent workflow, interna
 ### Application and Agent Flow
 
 ```mermaid
-flowchart TD
-    U["User: query and location"] --> UI["Next.js interface and Clerk authentication"]
-    UI --> API["FastAPI backend"]
-    API --> C["Assistant / classifier"]
-    C -->|"Internal service search"| R["Internal retrieval pipeline"]
-    C -->|"External search route"| X["Google Maps / web search"]
-    C -->|"Greeting or direct response"| O["Response to interface"]
-    R --> E["Selected evidence"]
-    X --> E
-    E --> G["Generator"]
-    G --> V["Reviewer"]
-    V -->|"Return"| O
-    V -.->|"Configured refinement"| G
-    ORS["OpenRouteService"] -.->|"Travel estimates where configured"| R
-    O --> M["Service details and Mapbox display"]
+graph TD
+    USER["User query and location"] --> FRONTEND["Next.js interface and Clerk authentication"]
+    FRONTEND --> API["FastAPI backend"]
+    API --> CLASSIFIER["Assistant and classifier"]
+
+    CLASSIFIER -->|Internal service search| RETRIEVER["Internal retrieval pipeline"]
+    CLASSIFIER -->|External search| EXTERNAL["Google Maps and web search"]
+    CLASSIFIER -->|Direct response| RESPONSE["Response to interface"]
+
+    RETRIEVER --> EVIDENCE["Selected evidence"]
+    EXTERNAL --> EVIDENCE
+    EVIDENCE --> GENERATOR["Generator"]
+    GENERATOR --> REVIEWER["Reviewer"]
+
+    REVIEWER -->|Return answer| RESPONSE
+    REVIEWER -.-> GENERATOR
+
+    ROUTING["OpenRouteService"] -.-> RETRIEVER
+    RESPONSE --> DISPLAY["Service details and Mapbox display"]
 ```
+
+Dotted arrows indicate optional response refinement and travel-time integration, depending on configuration.
 
 ### Improved Internal Retrieval and Evaluation Flow
 
 ```mermaid
-flowchart TD
-    Q["Service request and location constraints"] --> S["Focused category-search input"]
-    S --> V["Embeddings and Milvus Lite ranking"]
-    V --> P["Collection policy: top 1 / top 3 / exhaustive diagnostic"]
-    P --> DB["MongoDB candidate retrieval"]
-    SNAP["Frozen retained snapshot"] -->|"Import into evaluation database"| DB
-    DB --> F["Type, radius, rating, hours and identity checks"]
-    F --> K["Deduplicate, rank and select per service group"]
-    K --> E["Selected facts and computed distances"]
-    E --> G["Generation and configured review"]
-    G --> OUT["Answer and execution trace"]
-    OUT --> SCORE["Retrieval metrics and DeepEval"]
-    REF["Independent reference evidence and answers"] -->|"Scoring only"| SCORE
+graph TD
+    QUERY["Service request and location constraints"] --> SEARCH["Focused category search"]
+    SEARCH --> VECTOR["Embeddings and Milvus Lite ranking"]
+    VECTOR --> POLICY["Top 1, top 3, or exhaustive collection search"]
+
+    POLICY --> DATABASE["MongoDB candidate retrieval"]
+    SNAPSHOT["Frozen retained snapshot"] -->|Evaluation database import| DATABASE
+
+    DATABASE --> FILTER["Type, radius, rating, hours and identity checks"]
+    FILTER --> SELECT["Deduplicate, rank and select per service group"]
+    SELECT --> CONTEXT["Selected facts and computed distances"]
+
+    CONTEXT --> GENERATION["Generation and configured review"]
+    GENERATION --> OUTPUT["Answer and execution trace"]
+    OUTPUT --> EVALUATION["Retrieval metrics and DeepEval"]
+
+    REFERENCES["Reference evidence and answers"] -->|Scoring only| EVALUATION
 ```
 
 **Evaluation boundary:** Controlled internal experiments use the frozen retained snapshot and bypass autonomous external routing. Their reference records are intended for independent review and remain marked unreviewed in the reported results. Reference answers must never enter the generation prompt. Straight-line benchmark distances are distinct from road-travel estimates, and snapshot fields do not certify live business conditions. The recorded Milvus Lite experiments use `AUTOINDEX`; this architecture does not claim a successful local HNSW implementation.
