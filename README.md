@@ -15,7 +15,7 @@ LocaleLive is an AI-powered local search application. Ask for a service in ordin
 - Uses semantic search over service descriptions with Hugging Face embeddings and Milvus Lite.
 - Stores place records in MongoDB Atlas and supports location-based retrieval.
 - Uses routing, maps, and web search integrations where configured.
-- Runs as Docker containers for deployment on AWS.
+
 
 ## Toronto Dataset
 
