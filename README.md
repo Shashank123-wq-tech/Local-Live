@@ -8,6 +8,101 @@
 
 LocaleLive is an AI-powered local search application. Ask for a service in ordinary language, and the application interprets the request, searches place data, and returns relevant results with location context.
 
+## Problem Statement
+
+Local-service search requires more than matching a query to a business category. A request such as “Find three dog parks within five kilometres” requires the system to understand the service, identify relevant places, enforce the geographic boundary, rank qualifying records, and explain the results using supported facts. Additional requirements such as minimum ratings, opening hours, and multiple service groups make the task more demanding.
+
+A fluent answer can conceal a retrieval failure: the system may search the wrong category, discard eligible places too early, or conclude that no results exist after examining incomplete evidence. Missing information about hours or occupancy can also become an unsupported recommendation if it is interpreted as a confirmed fact.
+
+**LocaleLive addresses the problem of turning natural-language local-service requests into traceable, geographically relevant recommendations, while separating evidence retrieval, constraint handling, answer generation, and response review.**
+
+**Tags:** `agentic-ai` · `retrieval-augmented-generation` · `local-service-search` · `semantic-search` · `geospatial-search` · `langgraph` · `milvus-lite` · `mongodb` · `fastapi` · `deepeval` · `ai-evaluation`
+
+## Approach: From User Intent to Evidence-Based Recommendations
+
+The design breaks the task into independently inspectable stages:
+
+1. **Interpret the request.** Identify the requested services, available location information, and supported constraints. In the controlled experiments, fixed anchors and explicit benchmark specifications supply these inputs; unrestricted extraction is a separate capability to evaluate.
+2. **Discover service categories.** Embed a focused service query and compare it with service descriptions in Milvus Lite. Category similarity identifies where to search; it does not establish that an individual place qualifies.
+3. **Retrieve geographic candidates.** Query MongoDB for records in the selected collections and location scope. The experimental configurations compare one category, three categories, and an exhaustive collection-search diagnostic.
+4. **Apply constraints before limiting results.** Check service type, distance, stored ratings, explicitly supported hours, and identity rules. Deduplicate and rank eligible places before selecting the requested result count.
+5. **Prepare evidence for generation.** Supply selected place facts and computed distances. Keep verbose audit metadata in the trace rather than unnecessarily expanding the model prompt.
+6. **Generate and review.** Produce a response from the selected evidence and apply the configured reviewer. Distinguish insufficient retrieved evidence from a verified absence of qualifying places.
+7. **Evaluate each stage.** Record category rankings, candidate and selected document IDs, generation context, answers, and failures. Compare retrieval measurements and DeepEval scores using a versioned snapshot and reference set.
+
+## Full System Architecture
+
+The following design connects the application interface, agent workflow, internal retrieval pipeline, external tools, and evaluation layer. It introduces the improved internal design evaluated in the experiments; it does not imply that every experimental change is already active in the live deployment.
+
+### Application and Agent Flow
+
+```mermaid
+flowchart TD
+    U["User: query and location"] --> UI["Next.js interface and Clerk authentication"]
+    UI --> API["FastAPI backend"]
+    API --> C["Assistant / classifier"]
+    C -->|"Internal service search"| R["Internal retrieval pipeline"]
+    C -->|"External search route"| X["Google Maps / web search"]
+    C -->|"Greeting or direct response"| O["Response to interface"]
+    R --> E["Selected evidence"]
+    X --> E
+    E --> G["Generator"]
+    G --> V["Reviewer"]
+    V -->|"Return"| O
+    V -.->|"Configured refinement"| G
+    ORS["OpenRouteService"] -.->|"Travel estimates where configured"| R
+    O --> M["Service details and Mapbox display"]
+```
+
+### Improved Internal Retrieval and Evaluation Flow
+
+```mermaid
+flowchart TD
+    Q["Service request and location constraints"] --> S["Focused category-search input"]
+    S --> V["Embeddings and Milvus Lite ranking"]
+    V --> P["Collection policy: top 1 / top 3 / exhaustive diagnostic"]
+    P --> DB["MongoDB candidate retrieval"]
+    SNAP["Frozen retained snapshot"] -->|"Import into evaluation database"| DB
+    DB --> F["Type, radius, rating, hours and identity checks"]
+    F --> K["Deduplicate, rank and select per service group"]
+    K --> E["Selected facts and computed distances"]
+    E --> G["Generation and configured review"]
+    G --> OUT["Answer and execution trace"]
+    OUT --> SCORE["Retrieval metrics and DeepEval"]
+    REF["Independent reference evidence and answers"] -->|"Scoring only"| SCORE
+```
+
+**Evaluation boundary:** Controlled internal experiments use the frozen retained snapshot and bypass autonomous external routing. Their reference records are intended for independent review and remain marked unreviewed in the reported results. Reference answers must never enter the generation prompt. Straight-line benchmark distances are distinct from road-travel estimates, and snapshot fields do not certify live business conditions. The recorded Milvus Lite experiments use `AUTOINDEX`; this architecture does not claim a successful local HNSW implementation.
+
+## Tool and Framework Licenses
+
+The table summarizes upstream licenses for the named components. Links point to official license sources. This is an introductory inventory, not a version-pinned audit of every direct and transitive dependency; the notices accompanying the installed releases remain authoritative.
+
+| Tool or framework | License or governing terms | Scope |
+|---|---|---|
+| Python | [PSF License Agreement and included notices](https://docs.python.org/3/license.html) | Language runtime |
+| FastAPI | [MIT](https://github.com/fastapi/fastapi/blob/master/LICENSE) | Backend framework |
+| LangGraph | [MIT](https://github.com/langchain-ai/langgraph/blob/main/LICENSE) | Agent orchestration library |
+| LangChain | [MIT](https://github.com/langchain-ai/langchain/blob/master/LICENSE) | LLM integration library |
+| Milvus Lite | [Apache-2.0](https://github.com/milvus-io/milvus-lite/blob/main/LICENSE) | Local vector database |
+| DeepEval | [Apache-2.0](https://github.com/confident-ai/deepeval/blob/main/LICENSE.md) | Evaluation framework; judge API access is separate |
+| Next.js | [MIT](https://github.com/vercel/next.js/blob/canary/license.md) | Frontend framework |
+| React | [MIT](https://github.com/facebook/react/blob/main/LICENSE) | UI library |
+| TypeScript | [Apache-2.0](https://github.com/microsoft/TypeScript/blob/main/LICENSE.txt) | Language tooling |
+| Tailwind CSS | [MIT](https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE) | Styling framework |
+| MongoDB Community Server | [SSPL v1](https://www.mongodb.com/legal/licensing/server-side-public-license) | Database server; MongoDB Atlas access has separate service terms |
+| PostgreSQL | [PostgreSQL License](https://www.postgresql.org/about/licence/) | Database software where configured |
+| Docker Compose | [Apache-2.0](https://github.com/docker/compose/blob/main/LICENSE) | Container orchestration tooling |
+| Docker Desktop | [Docker Subscription Service Agreement](https://www.docker.com/legal/docker-subscription-service-agreement/) | Desktop product; not covered solely by Compose's license |
+| Mapbox GL JS | [Version-dependent Mapbox license and service terms](https://github.com/mapbox/mapbox-gl-js/blob/main/LICENSE.txt) | Current releases use Mapbox terms; versions 1.13 and earlier use BSD-3-Clause |
+
+**Hosted APIs and model access:** Groq, Hugging Face Inference, Clerk, MongoDB Atlas, Google Maps, OpenRouteService, Tavily, and the OpenAI judge API require their respective service agreements. An SDK's open-source license does not replace those agreements. Model weights and dataset redistribution rights must be checked separately for the exact model and data source used.
+
+**LocaleLive project license:** No project license is specified in the supplied document. This component inventory does not assign a license to LocaleLive or its dataset; any repository license and retained upstream notices must be considered separately.
+
+---
+
+
 ## What the Application Does
 
 - Accepts natural-language requests for local services.
@@ -472,4 +567,4 @@ Elewah, A., Elgazzar, K., & Elnaffar, S. (2025). **Agentic Search Engine for Rea
 The experimental results reported in this repository are from LocaleLive’s own evaluations, not those of the referenced paper.
 
 ## Author
-SHASHANK - DIXIT 
+SHASHANK - DIXIT
